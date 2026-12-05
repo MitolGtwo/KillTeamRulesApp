@@ -42,6 +42,51 @@ object MapsRepository {
             category = MapCategory.VOLKUS,
             number = 1,
             title = "Volkus Map 1",
+            image = R.drawable.map_vk_13
+        ),
+        GameMap(
+            id = "volkus_2",
+            category = MapCategory.VOLKUS,
+            number = 2,
+            title = "Volkus Map 2",
+            image = R.drawable.map_vk_14
+        ),
+        GameMap(
+            id = "volkus_3",
+            category = MapCategory.VOLKUS,
+            number = 3,
+            title = "Volkus Map 3",
+            image = R.drawable.map_vk_15
+        ),
+        GameMap(
+            id = "volkus_4",
+            category = MapCategory.VOLKUS,
+            number = 4,
+            title = "Volkus Map 4",
+            image = R.drawable.map_vk_16
+        ),
+        GameMap(
+            id = "volkus_5",
+            category = MapCategory.VOLKUS,
+            number = 5,
+            title = "Volkus Map 5",
+            image = R.drawable.map_vk_17
+        ),
+        GameMap(
+            id = "volkus_6",
+            category = MapCategory.VOLKUS,
+            number = 6,
+            title = "Volkus Map 6",
+            image = R.drawable.map_vk_18
+        ),
+
+
+
+        /*GameMap(
+            id = "volkus_1",
+            category = MapCategory.VOLKUS,
+            number = 1,
+            title = "Volkus Map 1",
             image = R.drawable.map_vk_1
         ),
         GameMap(
@@ -120,7 +165,7 @@ object MapsRepository {
             number = 12,
             title = "Volkus Map 12",
             image = R.drawable.map_vk_12
-        ),
+        ),*/
         GameMap(
             id = "itd_0",
             category = MapCategory.INTO_THE_DARK,
@@ -179,7 +224,67 @@ object MapsRepository {
             title = "Into the Oscurito Map 6",
             image = R.drawable.map_itd_6
         ),
+
         GameMap(
+            id = "tw_0",
+            category = MapCategory.TOMB_WORLD,
+            number = 1,
+            title = "Tombo World Map 1",
+            image = R.drawable.tw_comp1,
+            randomizable = false
+        ),
+        GameMap(
+            id = "tw_00",
+            category = MapCategory.TOMB_WORLD,
+            number = 1,
+            title = "Tombo World Map 1",
+            image = R.drawable.tw_comp2,
+            randomizable = false
+        ),
+
+        GameMap(
+            id = "tw_7",
+            category = MapCategory.TOMB_WORLD,
+            number = 1,
+            title = "Tombo World Map 1",
+            image = R.drawable.map_tw_7
+        ),
+        GameMap(
+            id = "tw_8",
+            category = MapCategory.TOMB_WORLD,
+            number = 2,
+            title = "Tombo World Map 2",
+            image = R.drawable.map_tw_8
+        ),
+        GameMap(
+            id = "tw_9",
+            category = MapCategory.TOMB_WORLD,
+            number = 3,
+            title = "Tombo World Map 3",
+            image = R.drawable.map_tw_9
+        ),
+        GameMap(
+            id = "tw_10",
+            category = MapCategory.TOMB_WORLD,
+            number = 4,
+            title = "Tombo World Map 4",
+            image = R.drawable.map_tw_10
+        ),
+        GameMap(
+            id = "tw_11",
+            category = MapCategory.TOMB_WORLD,
+            number = 5,
+            title = "Tombo World Map 5",
+            image = R.drawable.map_tw_11
+        ),
+        GameMap(
+            id = "tw_12",
+            category = MapCategory.TOMB_WORLD,
+            number = 6,
+            title = "Tombo World Map 6",
+            image = R.drawable.map_tw_12
+        ),
+       /* GameMap(
             id = "tw_0",
             category = MapCategory.TOMB_WORLD,
             number = 1,
@@ -237,8 +342,63 @@ object MapsRepository {
             title = "Tombo World Map 6",
             image = R.drawable.map_tw_6
         )
-    )
 
+        */
+
+        /*GameMap(
+            id = "armagedon",
+            category = MapCategory.ARMAGEDON,
+            number = 1,
+            title = "Armagedon 0",
+            image = R.drawable.comp_arma,
+            randomizable = false
+        ),*/
+        GameMap(
+            id = "armagedon_1",
+            category = MapCategory.ARMAGEDON,
+            number = 1,
+            title = "Armagedon 1",
+            image = R.drawable.map_arma_1
+        ),
+        GameMap(
+            id = "armagedon_2",
+            category = MapCategory.ARMAGEDON,
+            number = 2,
+            title = "Armagedon 2",
+            image = R.drawable.map_arma_2
+        ),
+        GameMap(
+            id = "armagedon_3",
+            category = MapCategory.ARMAGEDON,
+            number = 3,
+            title = "Armagedon 3",
+            image = R.drawable.map_arma_3
+        ),
+        GameMap(
+            id = "armagedon_4",
+            category = MapCategory.ARMAGEDON,
+            number = 4,
+            title = "Armagedon 4",
+            image = R.drawable.map_arma_4
+        ),
+        GameMap(
+            id = "armagedon_5",
+            category = MapCategory.ARMAGEDON,
+            number = 5,
+            title = "Armagedon 5",
+            image = R.drawable.map_arma_5
+        ),
+        GameMap(
+            id = "armagedon_6",
+            category = MapCategory.ARMAGEDON,
+            number = 6,
+            title = "Armagedon 6",
+            image = R.drawable.map_arma_6
+        ),
+
+
+
+    )
 @Composable
 fun MapCategoryReference(category: MapCategory) {
     when (category) {
@@ -296,6 +456,10 @@ fun MapCategoryReference(category: MapCategory) {
                     contentScale = ContentScale.Fit
                 )
             }
+        }
+
+        MapCategory.ARMAGEDON -> {
+            // Placeholder for Armagedon layout/components reference
         }
     }
 }

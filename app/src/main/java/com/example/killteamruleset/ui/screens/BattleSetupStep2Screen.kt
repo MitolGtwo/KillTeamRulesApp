@@ -233,6 +233,8 @@ import com.example.killteamruleset.ui.components.MapViewer
                                     R.drawable.tw_comp1,
                                     R.drawable.tw_comp2
                                 )
+
+                                MapCategory.ARMAGEDON -> emptyList()
                             }
                             showMapViewer = true
                         },

@@ -175,6 +175,18 @@ fun MapsCritOpsScreen(
                             selectedMapSet = null
                         }
                     )
+
+                    RandomizerToggle(
+                        label = "Armagedon",
+                        selected = selectedCategory == MapCategory.ARMAGEDON,
+                        modifier = Modifier.weight(1f),
+                        onClick = {
+                            selectedCategory = MapCategory.ARMAGEDON
+                            selectedMap = null
+                            selectedCritOp = null
+                            selectedMapSet = null
+                        }
+                    )
                 }
             }
 
@@ -205,6 +217,9 @@ fun MapsCritOpsScreen(
                                         R.drawable.tw_comp1,
                                         R.drawable.tw_comp2
                                     )
+
+                                MapCategory.ARMAGEDON ->
+                                    emptyList()
                             }
 
                             showMapViewer = true

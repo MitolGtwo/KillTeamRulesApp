@@ -31,7 +31,9 @@ import com.example.killteamruleset.ui.localization.setAppLocale
 import com.example.killteamruleset.ui.navigation.AppNavigation
 import kotlinx.coroutines.launch
 import com.example.killteamruleset.R
+import com.example.killteamruleset.state.BattleRepository
 import com.example.killteamruleset.ui.localization.LocaleUtils
+import kotlinx.coroutines.flow.first
 
 @Composable
 fun MainScreen(
@@ -77,7 +79,14 @@ fun MainScreen(
                         scope.launch { drawerState.open() }
                     },
                     onBattleClick = {
-
+                        scope.launch {
+                            val battle = BattleRepository.loadCurrentBattle(context).first()
+                            if (battle != null && !battle.isFinished && battle.playerTeamId.isNotBlank()) {
+                                navController.navigate("battleSetupStep3")
+                            } else {
+                                navController.navigate("battleTracker")
+                            }
+                        }
                     },
                     onKillTeamsClick = {
                         navController.navigate("alliances") // ✅ NORMAL FLOW

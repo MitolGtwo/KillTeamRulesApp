@@ -75,7 +75,7 @@ that sequence, inflict 1 additional damage.
 
     <string name="canticle_elimination_description"><![CDATA[
 Whenever a friendly **HUNTER CLADE RANGER** is within 3\" of this operative,
-that friendly operative range weapons have the Severe weapon rule.
+that friendly operative range weapons have the **Punishing** weapon rule.
 ]]></string>
 
     <string name="hunterclade_vox_signal_usage"><![CDATA[

@@ -392,12 +392,37 @@ object FactionRuleRepository {
 
             ),
 
+        "LoD" to listOf(
+            FactionRule(
+                id = "pyromortis",
+                title = "PYROMORTIS",
+                lore = R.string.pyromortis_lore,
+                ruleText = R.string.pyromortis_description,
+                imageRes = R.drawable.pirobo_rule,
+
+                ),
+            FactionRule(
+                id = "arrive_in_time",
+                title = "ARRIVE IN TIME OF NEED",
+                lore = R.string.arrive_in_time_lore,
+                ruleText = R.string.arrive_in_time_description,
+
+
+                ),
+            FactionRule(
+                id = "novitiate_markers",
+                title =null,
+                lore = null,
+                ruleText = null,
+                imageRes = null
+            ),
+        ),
 
         //Novitiate
         "novitiates" to listOf(
             FactionRule(
                 id = "acts_of_faith",
-                title = "WRECKA RAMPAGE",
+                title = "ACTS OF FAITH",
                 lore = R.string.acts_of_faith_lore,
                 ruleText = R.string.acts_of_faith_description,
 

@@ -1,229 +1,213 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
 
-
     <string name="crit_op_1_atitle"><![CDATA[
-    SECURE/ 1 APL
+    SECURE / 1 APL
 ]]></string>
 
     <string name="crit_op_1_usage"><![CDATA[
-Un objetivo controlado por el Operativo activo es asegurado por tu kill team hasta que el kill team enemigo realice la acción **SECURE** sobre
-ese mismo objetivo.\n\n
+    Un marcador de objetivo que controle el Operativo activo queda asegurado por tu kill team hasta que el
+    kill team enemigo asegure ese marcador de objetivo.\n\n
 
-Un Operativo no puede hacer esta accion durante el primer turno, o estando en rango de control de un Operativo enemigo.
+    Un Operativo no puede realizar esta acción durante el primer turno, o mientras esté dentro del rango de
+    control de un Operativo enemigo.
 ]]></string>
 
     <string name="crit_op_1_victory"><![CDATA[
-Al final de cada turno despues del primero:\n
-\n 
-• Si un objetivo esta asegurado por tu kill team, ganas 1VP.\n
-\n 
-• Si tienes mas objetivos asegurado que tu oponente, ganas 1VP.
+    Al final de cada turno después del primero:\n
+    \n
+    •Si un marcador de objetivo está asegurado por tu kill team, obtienes 1VP.
+    \n
+    •Si más marcadores de objetivo están asegurados por tu kill team que por tu oponente, obtienes 1VP.
 ]]></string>
+
 
 
     <string name="crit_op_2_atitle"><![CDATA[
-    LOOT/ 1 APL
+    LOOT / 1 AP
 ]]></string>
 
     <string name="crit_op_2_usage"><![CDATA[
-Un marcador de objetivo controlado por el Operativo activo esta **Loteado**\n\n
+    Un marcador de objetivo que controle el Operativo activo es saqueado.\n\n
 
-Un Operativo no puede realizar esta accion durante el primer turno, mientras el Operativo esta en rango de control de un Enemigo, o si ese marcador de objetivo
-ya ha sido **Loteado** durante este turno.
+    Un Operativo no puede realizar esta acción durante el primer turno, mientras esté dentro del rango de
+    control de un Operativo enemigo, o si ese marcador de objetivo ya ha sido saqueado durante este
+    turno.
 ]]></string>
 
     <string name="crit_op_2_victory"><![CDATA[
-Siempre que un Operativo aliado haga la acción **LOOT**, ganas 1VP (hasta un maximo de 2VP por turno).
+    Siempre que un Operativo aliado realice la acción **Loot**, obtienes 1VP (hasta un máximo
+    de 2VP por turno).
 ]]></string>
+
 
 
     <string name="crit_op_3_atitle"><![CDATA[
-    INITIATE TRANSMISSION/ 1 APL
+    INITIATE TRANSMISSION / 1 AP
 ]]></string>
 
     <string name="crit_op_3_usage"><![CDATA[
-   El objetivo controlando por el Operativo esta transmitiendo hasta el inicio del siguiente
-   turno\n\n
-   Un Operativo no puede hacer esta accion durante el primer turno, o estando en rango de control
-   de un Operativo enemigo.
+   Un marcador de objetivo que controle el Operativo activo estará transmitiendo hasta el comienzo del
+   siguiente turno.\n\n
+
+   Un Operativo no puede realizar esta acción durante el primer turno, o mientras esté dentro del rango de
+   control de un Operativo enemigo.
 ]]></string>
 
     <string name="crit_op_3_victory"><![CDATA[
-    Al final de cada turno despues del primero:\n
-
-    • Si controlas un objetivo que este transmitiendo, ganas 1VP.\n
-
-    • Si controlas mas objetivos que esten transmitiendo que el oponente,
-    ganas 1VP.
+    Al final de cada turno después del primero:\n
+    \n
+    •Si los Operativos aliados controlan algún marcador de objetivo transmitiendo, obtienes 1VP.\n
+    \n
+    •Si los Operativos aliados controlan más marcadores de objetivo transmitiendo que los Operativos enemigos,
+    obtienes 1VP.
 ]]></string>
-
 
 
 
     <string name="crit_op_4_atitle"><![CDATA[
-    MOVE ORB / 1APL
+    CONVERT DATA-SPIRIT / 1 AP
 ]]></string>
 
     <string name="crit_op_4_usage"><![CDATA[
-    Si el Operativo activo controla el marcador de objetivo que tenga el **ORBE**, mueve
-    ese token de la siguiente forma:\n
-    \n
-    • Si el **ORBE** esta en el objetivo del centro, muevelo a cualquier objetivo dentro de las
-    zonas de cualquier jugador (tu escoges).\n
-    \n
-   • Si el **ORBE** esta en la zona de cualquier jugador, mueve el **ORBE** hasta el objetivo del centro.\n\n
-
-  Un Operativo no puede hacer esta accion durante el primer turno, estando en rango de control de un
-  Operativo enemigo, o si no controla un marcador de mision que tenga el **ORBE**.
+   Un marcador de objetivo que controle el Operativo activo que esté alineado con tu oponente deja de estar
+   alineado.\n
+   \n
+   Alternativamente, un marcador de objetivo que controle el Operativo activo que no esté alineado se alinea con
+   tu kill team para ese turno.
+   \n\n
+   Un Operativo no puede realizar esta acción durante el primer turno, o mientras esté dentro del rango de
+   control de un Operativo enemigo.
 ]]></string>
 
     <string name="crit_op_4_aditional"><![CDATA[
-    Al inicio de la batalla, el marcador de objetivo central tiene el token **ORB**.
+   En el paso de Preparación de cada turno después del primero, cada marcador de objetivo que esté controlado
+   por Operativos aliados se alinea con tu kill team para este turno.
 ]]></string>
 
     <string name="crit_op_4_victory"><![CDATA[
-    Al final de cada turno despues del primero, por cada marcador de objetivo controlado por Operativos
-    aliados que no tenga el token **ORB**, ganas 1VP.
+    Al final de cada turno después del primero, por cada marcador de objetivo que esté alineado con tu
+    kill team, obtienes 1VP.\n
+    \n
+    No puedes obtener más de 2VP por esta OP por turno.
 ]]></string>
 
 
 
+
+    <string name="crit_op_5_atitle"><![CDATA[
+    DESECRATE / 1 AP
+]]></string>
+
+    <string name="crit_op_5_usage"><![CDATA[
+  Un marcador de objetivo que controle el Operativo activo que esté consagrado por Operativos enemigos deja de estar
+  Consagrado.
+  \n\nUn Operativo no puede realizar esta acción durante el primer turno, si un Operativo enemigo
+  disputa ese marcador, o mientras esté dentro del rango de control de un Operativo enemigo.
+]]></string>
+
     <string name="crit_op_5_aditional"><![CDATA[
-    En la **STRATEGIC PHASE** de cada turno despues del primero, empezando por el jugador con iniciativa
-    , cada jugador debe seleccionar un marcador de objetivo y una de las siguientes apuestas para
-    este turno:\n
-    \n
-    • Operativos aliados van a controlar ese objetivo al final de este turno.\n
-    \n
-    • Operativos enemigos no contestaran ese objetivo al final de este turno.\n
-    \n
-    Cada jugador, no puede seleccionar el mismo objetivo mas de una vez por batalla
-    (de esta forma se debe seleccionar cada objetivo durante la batalla).
+   Al final de cada turno después del primero, cada marcador de objetivo que controlen los Operativos aliados
+   que no esté Consagrado pasa a estar Consagrado por tus Operativos.
 ]]></string>
 
     <string name="crit_op_5_victory"><![CDATA[
-    Al final del cada turno despues del primero:\n
-    \n
-    • Si Operativos aliados controlan mas de objetivo que el enemigo, ganas 1VP.\n
-    \n
-    • Si cumples tu apuesta seleccionada, ganas 1VP.
+    Al final de cada turno, después de Consagrar los marcadores de objetivo, obtienes 1VP por cada
+    marcador de objetivo que controlen los Operativos aliados que esté Consagrado por Operativos aliados.\n
+
+   \nSiempre que un Operativo aliado realice la acción Desecrate, obtienes 1VP.
 ]]></string>
 
 
-    <string name="crit_op_6_aditional"><![CDATA[
-    Los Operativos pueden hacer la accion **Pick Up Marker** en cada objetivo en los
-    siguientes turnos:\n
-    \n
-        • **Turno 2** Pero debes gastar 2 APL (esta accion no puede ser gratis ni puede reducirse el costo de APL).\n
-        \n
-        • **Turno 3** Pero debes gastar 1 APL (esta accion no puede ser gratis ni puede reducirse el costo de APL).\n
-        \n
-        • **Turno 4** Como una accion normal.\n
-        \n
-
-    Cuando un Operativo esta cargado un objetivo, ese Operativo no puede removerse, ponerse otra vez
-    en el campo mas de 6\" de distancia (Ej Vuelo, Boost, Teleport).
+    <string name="crit_op_6_atitle"><![CDATA[
+    EXTRACT KEY / 1 AP
 ]]></string>
+
+    <string name="crit_op_6_usage"><![CDATA[
+  Si el Operativo activo controla el marcador de objetivo de tu oponente, ahora está transportando tu marcador de
+  misión Key. Los Operativos aliados pueden realizar la acción Pick Up Marker sobre tu marcador de misión Key durante el
+  resto de la batalla. Siempre que un Operativo esté transportando tu marcador de misión Key, no puede
+  realizar la acción Dash ni ser retirado y colocado de nuevo a más de 6\" de distancia.
+
+  \n\nUn Operativo no puede realizar esta acción durante el primer turno, mientras esté dentro del rango de
+  control de un Operativo enemigo, o si un Operativo aliado ya ha realizado esta acción durante
+  la batalla.
+]]></string>
+
 
     <string name="crit_op_6_victory"><![CDATA[
-    Al final de cada turno despues del primero, si Operativos aliados controlan mas objetivos
-    que el enemigo, ganas 1VP.\n
-    \n
-    Al final de la batalla, por cada objetivo que este siendo cargado por Operativos aliados
-    , ganas 1VP.
+Al final de cada turno después del primero, si los Operativos aliados controlan más marcadores de objetivo
+que los Operativos enemigos, obtienes 1VP.\n
+\nSiempre que un Operativo aliado realice la acción Extract Key, obtienes 1VP.\n
+\nAl final de la batalla, si los Operativos aliados disputan tu marcador de misión Key (o el marcador de objetivo
+de tu oponente si los Operativos aliados no realizaron la acción Extract Key), obtienes 1VP; si lo
+controlan, obtienes 2VP en su lugar.
 ]]></string>
-
-
 
 
     <string name="crit_op_7_atitle"><![CDATA[
-    DOWNLOAD/ 1 APL
+    DIRECT SIGNAL / 1 AP
 ]]></string>
 
     <string name="crit_op_7_usage"><![CDATA[
-    El objetivo central, o el objetivo de tu Oponente es **Descargado**\n\n
+     Un marcador de objetivo que controle el Operativo activo es activado para este turno.
 
-    Un Operativo no puede realizar esta accion durante el primer o segundo turno, mientras este en
-    rango de control de un agente Operativo, o si el marcador de Objetivo esta **Descargado** durante
-    la batalla.
+     \n\nUn Operativo no puede realizar esta acción durante el primer turno, mientras esté dentro del rango de
+     control de un Operativo enemigo, si un Operativo aliado ya ha realizado esta acción durante este
+     turno, o si ese marcador de objetivo ya está activado.
 ]]></string>
 
     <string name="crit_op_7_victory"><![CDATA[
-    Al final de cada turno despues del primero, si Operativos aliados controlan mas
-    objetivos que el enemigo, ganas 1VP. Ignora marcadores **Descargado** al determinar esto.\n
-\n
-    Cuando un Operativo realiza la accion **Descargar** durante el tercer turno, ganas 1VP.\n
-\n
-    Cuando un Operativo realiza la accion **Descargar** durante el tercer cuarto, ganas 2VP.
+    Siempre que un Operativo aliado realice la acción Direct Signal, si los Operativos aliados controlan 2
+    marcadores de objetivo, obtienes 1VP; si los Operativos aliados controlan 3 marcadores de objetivo, obtienes
+    2VP en su lugar.\n
+    \nAl final de cada turno después del primero, si los Operativos aliados controlan cualquier marcador de objetivo
+    activado, obtienes 1VP.
 ]]></string>
-
-
 
 
     <string name="crit_op_8_atitle"><![CDATA[
-    COMPILE DATA / 1 APL
+    INPUT CODE / 1 AP
 ]]></string>
 
     <string name="crit_op_8_usage"><![CDATA[
-    Un objetivo controlado por Operativo aliado gana 1 punto de **Data**. Usa un dado
-    para llevar la cuenta en ese marcador de objetivo.\n\n
-
-    Un Operativo no puede realizar esta accion durante el primer turno, mientras este en rango
-    de control de un Operativo enemigo, o si ese marcador de objetivo ya gano 1 punto de **Data**
-    durante este turno.
+    Si el Operativo activo controla tu marcador de objetivo, retira tu token de Unlock de él y
+    asígnalo al marcador de objetivo central o al marcador de objetivo de tu oponente.
+    \n\nUn Operativo no puede realizar esta acción durante el primer turno, o mientras esté dentro del
+    rango de control de un Operativo enemigo.
 ]]></string>
 
-    <string name="crit_op_8_atitle2"><![CDATA[
-    SEND DATA / 1 APL
-]]></string>
-
-    <string name="crit_op_8_usage2"><![CDATA[
-    Remueve todos los puntos **Data** de un objetivo que el Operativo controle.\n\n
-
-    Un Operativo no puede hacer esta accion durante el primer, segundo o tercer turno,
-    mientras este en rango de control de un Operativo enemigo, o si ese marcador de objetivo
-    no tiene ninguno punto **Data** para remover.
+    <string name="crit_op_8_aditional"><![CDATA[
+Cada marcador de objetivo de jugador comienza la batalla con el token de Unlock de ese jugador.
 ]]></string>
 
     <string name="crit_op_8_victory"><![CDATA[
-    Al final del segundo y tercer turno, si Operativos aliados han realizado mas acciones **Compile Data**
-    durante este turno que tu oponente, ganas 1VP.\n
-
-    Cuando un Operativo aliado realiza la accion **Send Data**, ganas un numero de VP equivalente
-    al numero de puntos **Data** removidos.
+Al final de cada turno después del primero, si los Operativos aliados controlan más marcadores de objetivo
+que los Operativos enemigos, obtienes 1VP.\n
+\n
+La primera vez que un Operativo aliado realice la acción Input Code durante la batalla, obtienes 1VP
+si asignas tu token de Unlock al objetivo central, o 2VP si lo asignas al marcador de objetivo
+de tu oponente.\n
+\nAl final de la batalla, si los Operativos aliados controlan un marcador de objetivo con tu marcador de Unlock,
+obtienes 2VP si es el marcador de objetivo central, o 3VP si es el marcador de objetivo de tu oponente.
 ]]></string>
 
 
-
-    <string name="crit_op_9_atitle"><![CDATA[
-    REBOOT/ 2 APL
-]]></string>
-
-    <string name="crit_op_9_usage"><![CDATA[
-    Un objetivo **Apagado** que el Operativo controle deja de estar **Apagado**.\n\n
-
-    Un Operativo no puede hacer esta accion durante el primer turno, o mientras este en rango de control
-    de un Operativo enemigo.
-]]></string>
 
     <string name="crit_op_9_aditional"><![CDATA[
-    Al momento de ajustar el terreno de juego, despues de poner los marcadores de objetivo,
-    numera cada marcador de objetivo **1-3**.\n
+En el paso de Preparación de cada turno después del primero, comenzando con el jugador con iniciativa,
+cada jugador asigna un número en su marcador de objetivo, luego el jugador con iniciativa asigna
+uno al objetivo central. Cada número debe estar entre 1 y 6, y un jugador no puede asignar un número
+que ya haya sido asignado este turno.\n
 \n
-    Al inicio de la **STRATEGIC GAMBIT** de cada turno, cada jugador secretamente selecciona un
-    marcador de objetivo, tomando un numero de dados en su mano equivalente al numero del marcador
-    de objetivo, entonces ambos jugadores revelan simultaneamente:\n
-    \n
-    •Si ambos jugadores seleccionan el mismo objetivo, ese marcador de objetivo pasa a estar
-    **Apagado** durante este turno.\n
-    \n •Si cada jugador escoge uno marcador de objetivo distinto, el marcador que ningun jugador
-    selecciono pasa a estar **Apagado**.
+Al final de cada turno, retira cada número de los marcadores de objetivo que controlen los Operativos
+aliados y déjalo a un lado en tu Secuencia de Code. Luego, retira los números de Code de los marcadores de objetivo (si los hay).
 ]]></string>
 
     <string name="crit_op_9_victory"><![CDATA[
-    Al final de cada turno despues del primero, por cada marcador de objetivo controlado por
-    Operativos aliados que no este **Apagado**, ganas 1VP.
+Al final de la batalla, retira cualquier número duplicado de tu Secuencia y ordénalos de menor
+a mayor. Luego obtienes VP igual a la racha continua más alta de números restantes, por ejemplo,
+si tu Secuencia consiste en los números 1,6,4,5,5 obtendrías 3VP.
 ]]></string>
 
 </resources>

@@ -89,6 +89,21 @@ fun MapsScreen(
                     onMapClick = { expandedMap = it }
                 )
             }
+
+            // ⚔️ ARMAGEDON
+            item {
+                MapsCategorySection(
+                    title = "Armagedon",
+                    category = MapCategory.ARMAGEDON,
+                    expandedCategory = expandedCategory,
+                    onHeaderClick = {
+                        expandedCategory =
+                            if (expandedCategory == MapCategory.ARMAGEDON) null
+                            else MapCategory.ARMAGEDON
+                    },
+                    onMapClick = { expandedMap = it }
+                )
+            }
         }
 
         // 🖼 FULLSCREEN MAP OVERLAY (on top of everything)

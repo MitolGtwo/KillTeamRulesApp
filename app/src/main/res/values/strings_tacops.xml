@@ -4,287 +4,317 @@
     <!--Tacops-->
 
     <string name="recon_01_reveal">
-        The first time a friendly Operative performs the Scout action.
+        The first time a friendly Operative performs the Scan Enemies action.
     </string>
     <string name="recon_01_usage">
-        1 AP / Firefight Phase
+        1 AP
     </string>
     <string name="recon_01_description">
         <![CDATA[
-Select one ready enemy Operative visible to and more than 6\" from the active Operative.
-That enemy Operative is now monitored until the Ready step of the next Strategy phase.
+Place one of your Scanner mission markers within the active Operatives control range. That marker gains
+a number of Scan points equal to the total unmodified APL stat of enemy Operatives within 4\" of it.
 
-\n\nAn Operative cannot perform this action while it has an **Engage** order, during the first
-turning point, or while within control range of an enemy Operative.
-]]>
+\n\nAn Operative cannot perform this action during the first turning point, while within control range
+of an enemy Operative, while within 6" of another of your Scanner mission markers, or if friendly
+operatives already performed this action twice during the battle.]]>
     </string>
     <string name="recon_01_victory">
-        <![CDATA[At the end of each turning point after the first for each monitored enemy Operative that is visible to any friendly Operative, you score 1VP.\n
-        \nYou Cannot score more than 2VP from this TacOp per turning point.]]>
+        <![CDATA[
+        At the end of each turning point after the first, you can remove any of your Scanner mission
+        markers friendly Operatives control. If the total number of Scan points on those mission
+        markers was 6 or more, you score 1VP. If the total was 8 or more, you score 2VP instead.]]>
     </string>
 
 
     <string name="recon_02_reveal">
-        The first time you score VP from this TacOp.
+        When you first use this STRATEGIC GAMBIT.
+    </string>
+
+    <string name="recon_02_additional">
+        <![CDATA[
+        As a STRATEGIC GAMBIT in each turning point after the first, place two of your Flare Site
+        mission markers:\n
+        \n
+        • Wholly within your opponents territory.\n
+        • More than 2\" from the centreline and neutral killzone edges.\n
+        • More than 3\" from your other Flare Site markers.]]>
     </string>
 
     <string name="recon_02_usage">
-        1 APL / Firefight Phase
+        1 APL
     </string>
     <string name="recon_02_description">
         <![CDATA[
-If the active Operative controls an objective marker, that has not been searched by friendly Operatives,
-that Operative is now carrying one of your Retrieval mission markers and that objective marker is now searched.
+        One of your Flare Site mission markers the active Operative contests is fire.
 
- Friendly Operatives can perform the **Pick Up Marker** action on your Retrieval mission markers.
+        \n\nAn Operative cannot perform this action during the first turning point, while within
+        control of an enemy Operative, or if that marker has already been fired during the battle.
 
-\n\nAn Operative cannot perform this action during the first turning point,
-or while within control range of an enemy Operative, or if its already carrying a marker.
 ]]>
     </string>
     <string name="recon_02_victory" >
-        <![CDATA[The first time each objective marked is searched by a friendly Operative you score 1VP.\n
-        \nAt the end of the battle, for each of your Retrieval mission markers friendly Operatives are carrying,
-         you score 1VP.]]>
+        <![CDATA[Whenever one of your Flare Site mission markers is fired, you score 1VP.\n
+        \nYou cannot score more than 2VP from this TacOp per turning point.]]>
     </string>
 
 
     <string name="recon_03_reveal">
-        As a **STRATEGIC GAMBIT**.
+        When you first use this STRATEGIC GAMBIT.
     </string>
     <string name="recon_03_additional">
-        <![CDATA[Divide the killzone into two flanks(left and right) by drawing an
-                    imaginary line thats just like the centreline but vertical from each player
-                     kill zone edge.\n
-                     \n*An Operative contests a flank while is wholly within that side
-                    (left or right) and wholly within the enemy the opponents territory.\n
-                    *Friendly Operatives control a flank if the total APL stat of those contesting
-                    that side is greater than that of enemy Operatives.\n
-                     \n
-
-                     (Ex Your opponent has to follow these rules to contest the flank and denied
-                     you point, his operatives must be on one
-                     of the flanks and have a total APL in your territory greater than the total
-                     APL you have in his territory and flank.)]]>
+        <![CDATA[As a STRATEGIC GAMBIT in each turning point after the first, select three friendly
+        Operatives. You cannot select Operatives that are ignored for the kill op. You opponent then
+        selects two of those Operatives to be your scouts for the turning point. If there are only
+        one or two friendly Operatives that are not incapacitated, they automatically become your scouts.]]>
     </string>
     <string name="recon_03_victory">
-        <![CDATA[After you reveal this TacOp, at the end of each turning point after the first, for
-        each flank friendly Operatives control, you score 1VP.\n
-                     \nIn the fourth turning point, if friendly Operatives also controlled that flank at the end of
-        end of the third turning point, you score 2VP instead.\n
-                     \nYou cannot score more than 2VP from this TacOp per turning point.]]>
+        <![CDATA[
+At the end of each turning point after the first, if both of your scouts are wholly within your opponents
+territory, not within control range of enemy Operatives, and not within 6\" of each other, you score
+1VP.\n
+\nAt the end of each turning point after the first, for each of your scouts that are within 4\" of your
+opponents drop zone, , not within control range of enemy Operatives, and not within 6\" of each other,
+you score 1VP.
+\n\nYou cannot score more than 2VP from this TacOp per turning point.]]>
     </string>
 
 
     <string name="security_01_reveal">
-        When you perform the Plant Banner action.
+        When you first use this STRATEGIC GAMBIT.
     </string>
 
-    <string name="security_01_usage">
-        1 APL / Firefight Phase
-    </string>
-    <string name="security_01_description">
-
-<![CDATA[Place your Banner mission marker within the active Operatives control
-range, wholly within your opponents territory and more than 5\" from a neutral killzone edge.
-Operatives can perform the **Pick Up Marker** action on your Banner mission marker.
-
-\n\nAn Operative cannot perform this action during the first turning point, while within
-control range of an enemy Operative, or if a friendly Operative has already performed
-this action during the battle.
+    <string name="security_01_additional">
+       <![CDATA[
+       As a STRATEGIC GAMBIT in each turning point after the first, select three friendly Operatives.
+       You cannot select Operatives that are ignored for the kill op. You opponent then selects two of
+       those Operatives to be your Seekers for the turning point. If there are only one or two friendly
+       Operatives that are not incapacitated, they automatically become your Seekers.
 ]]>
     </string>
+
     <string name="security_01_victory">
-        At the end of each turning point after the first, if you Banner mission
-                     marker is wholly within you opponents territory and friendly operatives control
-                     it, you score 1VP; if thats true and no enemy Operatives contest it, you score
-                     2VP instead.\n
-                     \nYour Banner mission marker must be in the killzone to score(not being carried).
+        At the end of each turning point after the first, for each objective marker that is contested
+        by one or more friendly Seeker Operatives that are not within control range of enemy Operatives.
+        You score 1VP. Note that each Seeker must contest a different objective to score 2VP from this
+        OP.
     </string>
 
 
     <string name="security_02_reveal">
-        The first time a friendly Operative is incapacitated while contesting an objective marker.
+        As a STRATEGIC GAMBIT in the second turning point.
     </string>
-    <string name="security_02_additional">
-       <![CDATA[Whenever a friendly Operative is incapacitated while contesting an objective marker, that marker
-        gains one of your Martyr tokens. Note that this is only the first time each Operative is incapacitated
-        (Ex Hierotek Circle).\n
-\n
-As a **STRATEGIC GAMBIT** in each turning point after the first, select
-                     one friendly Operative to be your Envoy until the Ready step of the next
-                     Strategy phase. You cannot select an Operative you selected during a previous
-                     turning point.
-]]>
-    </string>
+
     <string name="security_02_victory">
-        <![CDATA[At the end of each turning point after the first, if a friendly Operative
-                     contest an objective marker that has one or more of your Martyr tokens, you can
-                     remove any of those tokens.\n
-                  \nFor each token you remove this way, you score 1VP;
-                    if friendly operatives also control that marker, you score 2VP instead.\n
-                    \nYou cannot score more than 2VP from this TacOp per turning point.]]>
+        <![CDATA[
+        At the end of each turning point after the first, if no enemy operatives are wholly within your
+        territory, you score 1VP.\n
+        \n
+        At the end of each turning point after the first, if the total APL stat of friendly Operatives
+        within 1\" of the centreline is greater than that of enemy operatives, you score 1VP.
+]]>
     </string>
 
 
     <string name="security_03_reveal">
-        The first time you select an envoy.
+        When you first use this STRATEGIC GAMBIT.
     </string>
     <string name="security_03_additional">
-        <![CDATA[As a **STRATEGIC GAMBIT** in each turning point after the first, select
-                     one friendly Operative to be your Envoy until the Ready step of the next
-                     Strategy phase.\n
-                     \nYou cannot select an Operative you selected during a previous
-                     turning point.]]>
+        <![CDATA[
+        As a STRATEGIC GAMBIT in the second turning point, place your Ritual Site mission marker in
+        the killzone. It must be placed wholly within your opponents territory, and it cannot be within
+        5\" if a neutral killzone edge.\n
+        \n
+        Whenever determining control of your Ritual Site marker, ignore friendly Operatives within
+        control range of enemy Operatives (your opponent determines control normally).
+
+]]>
     </string>
     <string name="security_03_victory">
-        <![CDATA[At the end of each turning point after the first, if your Envoy is wholly
-                     within enemy territory and not within control range of enemy Operatives, you score
-                     1VP; if this is true and your Envoy has not lost any wounds during that turning
-                     point, you score 2VP instead.]]>
+        <![CDATA[
+        At the end of each turning point after the first, if friendly Operatives control your Ritual Site
+        mission marker, you score 1VP, if this is true and no enemy Operative contest that marker, you
+        score an additional 1VP.
+]]>
     </string>
 
 
 
 
     <string name="seek_and_destroy_01_reveal">
-        <![CDATA[The first time an enemy Operative is incapacitated while contesting an objective
-                     marker, or the first time a friendly Operative performs the Clear action (whichever
-                     comes first)]]>
+        <![CDATA[
+        The first time you place a Trophy marker.
+        ]]>
     </string>
 
     <string name="seek_and_destroy_01_usage">
-        1 APL / Firefight Phase
+        1 APL
     </string>
     <string name="seek_and_destroy_01_description">
         <![CDATA[
-An objective marker the active Operative controls is cleared for the turning point.
-
-\n\nOperative cannot perform this action during the first turning point, while
-within control range of an enemy Operative.
+        Remove one of your Trophy markers the active operative controls.
+        \n\n An Operative cannot perform this action during the first turning point or while within
+        control range of an enemy Operative.
 ]]>
     </string>
     <string name="seek_and_destroy_01_additional">
         <![CDATA[
-When an enemy Operative that contests an objective marker is swept
-until the Ready step of the next Strategy phase.
+        Up to Six times per battle, whenever an enemy Operative that is not ignored for the kill op
+        is incapacitated, you can use this rule. If you do, before it is removed from the killzone,
+        place one of your Trophy mission markers within its control range.
 
 ]]></string>
     <string name="seek_and_destroy_01_victory">
         <![CDATA[
-At the end of each turning point after the first, if the centre of your opponents objective marker
-is cleared and enemy Operatives do not contest that marker, you score 1VP. If that marker is also
-Swept, you score 2VP instead\n
-\n
-If friendly Operatives control an objective marker that is Swept, you score 1VP.\n
-\n
-You cannot score more than 2VP from this OP per turning point.
+        Whenever a friendly Operative performs the Claim Trophy action, you score 1VP.
+        \n
+        \nYou cannot score more than 2VP from this TacOp per turning point.
 ]]></string>
 
 
     <string name="seek_and_destroy_02_reveal">
-        The first time you score VP from this TacOp
+        When you first use this STRATEGIC GAMBIT.
     </string>
 
+    <string name="seek_and_destroy_02_additional">
+        <![CDATA[
+        As a STRATEGIC GAMBIT in the second turning point, place your three Ceremony mission markers
+        in the zone. They cannot be placed within 4\" of each other.\n
+        \nWhenever an enemy Operative is incapacitated, select on of your Ceremony mission markers
+        within 3\" of it that is not blooded to become blooded.
+
+]]></string>
+
+    <string name="seek_and_destroy_02_usage">
+        1 APL
+    </string>
+
+    <string name="seek_and_destroy_02_description">
+    <![CDATA[
+        One of your blooded Ceremony mission markers the active operative contests also becomes
+        anointed.
+        \n\n An Operative cannot perform this action within control range of an enemy Operative.
+]]>
+</string>
     <string name="seek_and_destroy_02_victory">
         <![CDATA[
-Whenever a friendly Operative incapacitates an enemy Operative, if
-that friendly Operative is within 6\" of your opponents drop zone, you score
-1VP; if this is true and the enemy Operative had a Wounds stat of 12 or more,
-you score 2 VP instead.\n
-
-\nYou cannot score more than 2VP from this TacOp per turning point.
+        At the end of the battle, for each of your Ritual mission markers that is blooded, you score
+        1VP. For each of those markers which is also Anointed, you score an additional 1VP.
 ]]>
 
     </string>
 
 
     <string name="seek_and_destroy_03_reveal">
-        The first time an enemy Operative is incapacitated by a friendly Operative.
+        When you first use this STRATEGIC GAMBIT.
     </string>
+
     <string name="seek_and_destroy_03_additional">
         <![CDATA[
-Each time a friendly Operative incapacitates an enemy Operative, that
-friendly Operative gains one of your Dominate tokens, or two of your Dominate tokens if that enemy operative had a
-Wounds stat of 12 or more.
+As a STRATEGIC GAMBIT in each turning point after the first, select three enemy Operatives. You
+cannot select Operatives that are ignored for the kill op. Your opponent then selects two of those
+Operatives to be your targets for the turning point. If there are only one or two enemy Operatives that
+are not incapacitated, they automatically become your targets.
 
 ]]></string>
     <string name="seek_and_destroy_03_victory">
-        <![CDATA[At the end of the third and fourth turning point, you can remove Dominate
-                     tokens from friendly Operatives that are in the killzone and
-                      that arent incapacitated. For each you remove,
-                    you score 1VP.\n
-
-                    \nYou cannot score more than 3VP from this op per turning point.]]>
+        <![CDATA[
+        Whenever a friendly Operative incapacitates one of your targets for this turning point, you
+        score 1VP.
+]]>
     </string>
 
 
     <string name="infiltration_01_reveal">
-        The first time you score VP from this TacOp
+        The first time a friendly operative performs the Sabotage action.
     </string>
+
     <string name="infiltration_01_additional">
         <![CDATA[
-An enemy Operative is being tracked if its a valid target for a
-friendly Operative within 6\" of it.
-\nThat friendly operative must have a **Conceal** order.
-\nCannot be a valid target for the enemy Operative its attempting to Track.
-\nCannot be within control range of enemy Operatives.
+        At the end of each turning point, each of your Sabotage mission markers enemy Operatives
+        control is disabled until friendly Operatives control it.
 ]]>
     </string>
-    <string name="infiltration_01_victory">
-        <![CDATA[At the end of each turning point after the first:\n
-        \n*If one enemy Operative is being tracked, you score 1VP, or 2VP instead if its the fourth turning point.\n
 
-        \n*If two or more enemy Operatives are being tracked, you score 2VP.\n
-        \nYou cannot score more than 2VP from this TacOp per turning point.]]>
+    <string name="infiltration_01_usage">
+        1 APL
+    </string>
+    <string name="infiltration_01_description">
+        <![CDATA[
+        Place one of your Sabotage mission markers within the active operatives control range, wholly
+        within your opponents territory, and within 1\" of Heavy terrain. It cannot be the same
+        terraint feature that is within 1\" of another of your Sabotage mission markers, or the same
+        room if it is a killzone that uses the close quarters rule.
+
+        \n\nAn Operative cannot perform this action during the first turning point, while within control
+        range of an enemy Operative, or if friendly Operatives have already performed this active twice.
+]]>
+    </string>
+
+    <string name="infiltration_01_victory">
+        <![CDATA[
+        At the end of each turning point after the first, after determining disabled Sabotage markers,
+        you score 1VP for each of your Sabotage markers that is not disabled.
+]]>
     </string>
 
 
     <string name="infiltration_02_reveal">
-        The first time an enemy Operative is incapacitated.
+        The first time a friendly operative performs the Place Device action.
     </string>
     <string name="infiltration_02_additional">
-        Whenever an enemy Operative is incapacitated, before its removed from
-                     the killzone, place one of your Intelligence mission markers within its control
-                     range.\n
-        \nFriendly Operatives can perform the **Pick Up Marker** action on your Intelligence
-                     mission markers, and for the purpose of that actions conditions, an Operative can
-                     carry 2 Intelligence markers, or one other marker and one Intelligence marker.
+        Operatives can perform the Pick Up Marker action upon your Device mission markers. Whenever
+        an Operative does so, that mission marker is destroyed (remove it from the battle).
+
     </string>
+
+    <string name="infiltration_02_usage">
+        1 APL
+    </string>
+
+    <string name="infiltration_02_description">
+        <![CDATA[
+        Place one of your Device mission markers within the active operatives control range.
+
+        \n\nAn Operative cannot perform this action during the first turning point, while within control
+        range of an enemy Operative, or if there are already two of your Device mission markers in
+        the killzone or being carried.
+
+]]>
+    </string>
+
     <string name="infiltration_02_victory">
         <![CDATA[
-At the end of each turning point after the first, if any friendly Operative
-are carrying any of your Intelligence mission markers, you score 1VP.\n
-\nAt the end of the battle, for each of your Intelligence mission markers friendly
-Operatives are carrying, you score 1VP.
+        At the end of each turning point after the first, for each of your Device mission markers that
+        is in the killzone and within 4\" of an enemy Operative, you score 1VP. It cannot be the same
+        enemy Operative for both Device mission markers.
+
 ]]>
     </string>
 
     <string name="infiltration_03_reveal">
-        The first time a friendly Operative performs the Plant Device action.
+        The first time a friendly operative performs the Intercept Enemy Plans action.
     </string>
 
     <string name="infiltration_03_usage">
-        1 APL / Firefight Phase
+        1 APL
     </string>
     <string name="infiltration_03_description">
         <![CDATA[
-One objective marker the active operative controls gains one of your Device tokens.
+Select one enemy Operative that is a valid target for and within 3\" of the active Operative. That
+enemy operative is intercepted until the end of the turning point and the active Operative is now
+carrying one of your Plan Mission markers.
 
-\n\nAn Operative cannot perform this action during the first turning point, while within control
-range of an enemy Operative, or if that objective marker already has one of your Device tokens.
+\n\n An Operative cannot perform this action during the first turning point, while within control
+of an enemy Operative, if is already carrying a marker, if friendly Operatives already performed
+this action twice during this turning point, or if the selected Operative is already intercepted.
 ]]>
     </string>
-    <string name="infiltration_03_additional"><![CDATA[
-NONE
-]]></string>
-    <string name="infiltration_03_victory">
-        <![CDATA[At the end of each turning point after the first:\n
-        \n*If your opponents objective marker has one of your Device tokens, you score 1VP.\n
-        \n*For each other objective marker enemy Operatives contest that has one of your Device tokens
-        , you score 1VP.\n
 
-        \nYou cannot score more than 2VP from this TacOp per turning point.]]>
+    <string name="infiltration_03_victory">
+        <![CDATA[
+At the end of each turning point, remove your Plan mission markers (including those being carried),
+for each that friendly Operatives control when you do, you score 1VP.
+]]>
     </string>
 
 </resources>

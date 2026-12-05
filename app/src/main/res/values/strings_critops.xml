@@ -24,7 +24,7 @@
 
 
     <string name="crit_op_2_atitle"><![CDATA[
-    LOOT/ 1 APL
+    LOOT/ 1 AP
 ]]></string>
 
     <string name="crit_op_2_usage"><![CDATA[
@@ -43,7 +43,7 @@
 
 
     <string name="crit_op_3_atitle"><![CDATA[
-    INITIATE TRANSMISSION/ 1 APL
+    INITIATE TRANSMISSION/ 1 AP
 ]]></string>
 
     <string name="crit_op_3_usage"><![CDATA[
@@ -66,173 +66,148 @@
 
 
     <string name="crit_op_4_atitle"><![CDATA[
-    MOVE ORB / 1APL
+    CONVERT DATA-SPIRIT / 1 AP
 ]]></string>
 
     <string name="crit_op_4_usage"><![CDATA[
-   If the active Operative controls the objective marker that has the Orb token, move that token
-   as follows:\n
+   One objective marker the active Operative controls which is aligned to your opponent is no longer
+   aligned.\n
    \n
-   •If the center objective has it, move it to either players objective marker(you choice).\n
-   \n
-   •If a players objective marker has it,move it to the center objective marker.\n\n
-
-   An Operative cannot perform this action during the first turning point while within control
-   range of an enemy Operative, or if it does not control the objective marker that has the Orb token.
+   Alternatively, one objective marker the active Operative controls which is not aligned becomes to
+   your kill team for that turning point.
+   \n\n
+   An Operative cannot perform this action during the first turning point, or while within control
+   range of an enemy Operative.
 ]]></string>
 
     <string name="crit_op_4_aditional"><![CDATA[
-   At the start of the battle the center objective marker has the Orb token.
+   In the Ready Step of each turning point after the first, each objective marker that is controlled
+   by friendly Operatives becomes aligned to your kill team for this turning point.
 ]]></string>
 
     <string name="crit_op_4_victory"><![CDATA[
-    At the end of each turning point after the first, for each objective marker that friendly
-    Operatives control that does not have the Orb token, you score 1VP.
+    At the end of each turning point after the first, for each objective marker that is signed to your
+    kill team, you score 1VP.\n
+    \n
+    You cannot score more than 2VP from this OP per turning point.
 ]]></string>
 
 
 
 
+    <string name="crit_op_5_atitle"><![CDATA[
+    DESECRATE / 1 AP
+]]></string>
+
+    <string name="crit_op_5_usage"><![CDATA[
+  One objective marker the active Operative controls that is consecrated by enemy Operatives is no
+  longer Consecrated.
+  \n\nAn Operative cannot perform this action during the first turning point, if an enemy Operative
+  contests that marker, or while within control range of an enemy Operative.
+]]></string>
+
     <string name="crit_op_5_aditional"><![CDATA[
-   At the start of the **Strategic Gambit** step of each Strategy phase after the first,
-   starting with the player with initiative, each player must select both one objective marker
-   and one of the following claims for that turning point:\n
-   \n
-        •Friendly Operatives will control that objective marker at the end of this turning point.\n
-        \n
-
-        •Enemy Operatives wont contest that objective marker at the end of this turning point.\n
-        \n
-
-    Each player cannot select each objective marker more than once per battle (so they must
-    select each objective marker once during the battle).
+   At the end of each turning point after the first, each objective marker friendly Operatives control
+   that is not Consecrated becomes Consecrated by Operatives.
 ]]></string>
 
     <string name="crit_op_5_victory"><![CDATA[
-    At the end of each turning point, after the first:\n
-\n
-    •If friendly Operatives control more objective markers than enemy Operatives do, you score 1VP\n
-\n
-   •If your selected claim is true, you score 1VP
+    At the end of each Turning point, after Consecrating objective markers, you score 1VP for each
+    objective marker friendly Operatives control that is Consecrated by friendly Operatives.\n
+
+    \nWhenever a friendly Operative performs the Desecrate action, you score 1VP.
 ]]></string>
 
 
-    <string name="crit_op_6_aditional"><![CDATA[
-    Operatives can perform the **Pick Up Marker** action upon each objective marker in the
-    following turning points:\n
-    \n
-        • **Turn 2** But you must spend an **additional 2AP** (that action cannot be free and its
-        AP cannot be reduced).\n
-        • **Turn 23**, but you must spend an **additional 1AP** (that action cannot be free and its
-        AP cannot be reduced)\n
-        • **Turn 4**(as normal)
-
-    Whenever an Operative is carrying an objective marker, that operative cannot be removed and
-    set up again more than 6\" away.
+    <string name="crit_op_6_atitle"><![CDATA[
+    EXTRACT KEY / 1 AP
 ]]></string>
+
+    <string name="crit_op_6_usage"><![CDATA[
+  If the active Operative controls your opponents objective marker, it is now carrying your Key mission
+  marker. Friendly Operatives can perform the Pick Up Marker action upon your Key mission marker for the
+  remainder of the battle. Whenever an Operative is carrying your Key mission marker, it cannot
+  perform the Dash action or be removed and be set up again more than 6\" away.
+
+  \n\nAn Operative cannot perform this action during the first turning point, while within control
+  range of an enemy Operative, or if a friendly Operative has already performed this action during
+  the battle.
+]]></string>
+
 
     <string name="crit_op_6_victory"><![CDATA[
-    •At the end of each turning point, after the first, if friendly Operatives control more
-     objective markers than enemy Operatives do, you score 1VP.\n
-\n
-    •At the end of the battle, for each objective marker friendly Operatives are carrying, you score 1VP.
+At the end of each turning point after the first, if friendly Operatives control more objective markers
+than the enemy Operatives do, you score 1VP.\n
+\nWhenever a friendly Operative performs the Extract Key action, you score 1VP.\n
+\nAt the end of the battle, if friendly Operatives contest your Key mission marker (or your opponents
+objective marker if friendly Operatives did not perform the Extract Key action), you score 1VP, if they
+control it. You score 2VP instead.
 ]]></string>
 
 
     <string name="crit_op_7_atitle"><![CDATA[
-    DOWNLOAD/ 1 APL
+    DIRECT SIGNAL/ 1 AP
 ]]></string>
 
     <string name="crit_op_7_usage"><![CDATA[
-     One centre or opponents objective marker the Operative controls is downloaded.\n
-     \n
+     One objective marker the active Operative controls is activated for this turning point.
 
-   An Operative cannot perform this action during the first or second turning point, while
-   within control range of an enemy Operative, or if that objective marker has already been
-   downloaded during the battle.
+     \n\nAn Operative cannot perform this action during the first turning point, while within control
+     range of an enemy Operative, if a friendly Operative has performed this action during this turning
+     point, or if that objective marker is activated.
 ]]></string>
 
     <string name="crit_op_7_victory"><![CDATA[
-    •At the end of each turning point after the first, if friendly Operatives control more
-    objective markers than enemy Operatives do, you score 1VP. Ignore downloaded objective
-    markers when determining this.\n
-    \n
-
-    •Whenever a friendly Operative performs the <b>Download</b> action during the third turning point,
-    you score 1VP.\n
-    \n
-
-    •Whenever a friendly Operative performs the <b>Download</b> action during the fourth turning point,
-    you score 2VP.
+    Whenever a friendly Operative performs the Direct Signal action, if friendly Operatives control 2
+    objective markers, you score 1VP, if friendly Operatives control 3 objective markers, you score
+    2VP instead.\n
+    \nAt the end of each turning point after the first, if friendly Operatives control any activated objective
+    markers, you score 1VP.
 ]]></string>
 
 
     <string name="crit_op_8_atitle"><![CDATA[
-    COMPILE DATA / 1 APL
+    INPUT CODE / 1 AP
 ]]></string>
 
     <string name="crit_op_8_usage"><![CDATA[
-   One objective marker the active Operative controls gains 1 Data point. Use a dice as a
-   token to keep track of Data points at that objective marker.\n\n
-
-   An Operative cannot perform this action during the first turning point, while within
-   control range of an enemy Operative, or if that objective marker has already gained a
-   Data point during this turning point.
+    If the active Operative controls your objective marker, remove your Unlock Token from it and
+    assign it to either the centre objective marker or your opponents objective marker.
+    \n\nAn Operative cannot perform this action during the first turning point, or while within
+    control range of an enemy Operative,
 ]]></string>
 
-    <string name="crit_op_8_atitle2"><![CDATA[
-    SEND DATA / 1 APL
-]]></string>
-
-    <string name="crit_op_8_usage2"><![CDATA[
-   Remove all Data points from an objective marker the active operative controls.\n\n
-
-   An Operative cannot perform this action during the first, second, or third turning point,
-   while within control range of an enemy Operative, or if that objective marker doesnt have
-   any Data points to remove.
+    <string name="crit_op_8_aditional"><![CDATA[
+Each player objective marker starts the battle with that players Unlock token.
 ]]></string>
 
     <string name="crit_op_8_victory"><![CDATA[
-    •At the end of the second and third turning point, if friendly Operatives have performed
-    more **Compile Data** actions during that turning point than enemy Operatives have, you
-    score 1VP.\n
+At the end of each turning point after the first, if friendly Operatives control more objective
+markers  than enemy Operatives do, you score 1VP.\n
 \n
-    •Whenever a friendly operative performs the **Send Data** action, you score a number
-    of VP equal to the number of Data points removed.
+The first time a friendly Operative performs the Input Code action during the battle, you score 1VP
+if you assign your Unlock token to the centre objective, or 2VP if you assign it to your opponents
+objective marker.\n
+\nAt the end of the battle, if friendly Operatives control an objective marker with your Unlock marker,
+you score 2VP if it is the centre objective marker, or 3VP if it is your opponents objective marker.
 ]]></string>
 
 
-
-
-    <string name="crit_op_9_atitle"><![CDATA[
-    REBOOT/ 2 APL
-]]></string>
-
-    <string name="crit_op_9_usage"><![CDATA[
-    One **inert** objective marker the active Operative controls is no longer **inert**.\n\n
-
-   An Operative cannot perform this action during the first or second turning point, while
-   within control range of an enemy Operative.
-]]></string>
 
     <string name="crit_op_9_aditional"><![CDATA[
-    When setting up the battle, after setting up objective markers, number each objective marker
-    **1-3**.\n
-
-    At the start of the **Strategic Gambit** step of each Strategy phase, each player secretly
-    selects one objective marker, by putting a number of dice in their hand that matches that markers
-    number, then reveal simultaneously:\n
+In the Ready step of each turning point after the first, starting with the player with initiative,
+the player each assign one Code number on their objective marker, then the player with initiative assigns
+one to the centre objective. Each Code number must be between 1 and 6, and a player cannot assign a Code
+number which has already been assigned this turning point.\n
 \n
-        •If both players selected the same one, objective marker is **inert**> during
-         this turning point.\n
-\n
-        •If not, the objective marker that neither player selected is **inert** during
-        this turning point.
+At the end of each turning point, remove each Code number from objective markers friendly Operatives
+Control and set it aside into your Code Sequence. Then, remove Code numbers from objective markers (if any).
 ]]></string>
 
     <string name="crit_op_9_victory"><![CDATA[
-    At the end of each turning point after the first, for each objective marker friendly Operatives
-    control, you score 1VP. (Ignore **inert** objective markers when determining this).
+At the end of the battle, remove any duplicated numbers in your Code Sequence and arrange them from lowest
+to highest. Then you score VP equal to the highest continuous straight of numbers remaining, for example,
+if your Code Sequence consists of the numbers 1,6,4,5,5 you would score 3VP.
 ]]></string>
 
 </resources>

@@ -50,7 +50,7 @@ val YaegirTheyn = Operative(
             type = WeaponType.RANGED,
             attacks = 4,
             hit = "5+",
-            damage = "2/[[blue]]3[[/blue]]",
+            damage = "2/3",
             keywords = listOf(
             )
         ),

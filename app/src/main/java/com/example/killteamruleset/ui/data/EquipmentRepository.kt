@@ -367,6 +367,35 @@ object EquipmentRepository {
         ),
 
 
+        "LoD" to listOf(
+
+            Equipment(
+                id = "gheist_shells",
+                name = "GHEIST SHELLS",
+                lore =R.string.gheist_shells_lore,
+                description = R.string.gheist_shells_description
+            ),
+            Equipment(
+                id = "imperial_tarot",
+                name = "IMPERIAL TAROT SCRYER",
+                lore =R.string.imperial_tarot_lore,
+                description = R.string.imperial_tarot_description
+            ),
+            Equipment(
+                id = "lod_seals",
+                name = "SEALS OF EXECRATION",
+                lore =R.string.lod_seals_lore,
+                description = R.string.lod_seals_description
+            ),
+            Equipment(
+                id = "ghostly_flames",
+                name = "GHOSTLY FLAMES",
+                lore =R.string.ghostly_flames_lore,
+                description = R.string.ghostly_flames_description
+            )
+        ),
+
+
         "novitiates" to listOf(
 
             Equipment(

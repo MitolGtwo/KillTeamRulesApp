@@ -56,7 +56,7 @@ object CritOpsRepository {
         CritOp(
             id = "critop_4",
             number = 4,
-            title = "Orb",
+            title = "Align Data-Spirits",
             missionActions = listOf(
                 Ability(
                 title = null,
@@ -71,7 +71,14 @@ object CritOpsRepository {
         CritOp(
             id = "critop_5",
             number = 5,
-            title = "Stake Claim",
+            title = "Sacred Ground",
+            missionActions = listOf(
+                Ability(
+                    title = null,
+                    usage = R.string.crit_op_5_atitle,
+                    description = R.string.crit_op_5_usage
+                )
+            ),
             additionalRules = R.string.crit_op_5_aditional,
             victoryPoints = R.string.crit_op_5_victory
         ),
@@ -79,15 +86,21 @@ object CritOpsRepository {
         CritOp(
             id = "critop_6",
             number = 6,
-            title = "Energy Cells",
-            additionalRules = R.string.crit_op_6_aditional,
+            title = "Key Extraction",
+            missionActions = listOf(
+                Ability(
+                    title = null,
+                    usage = R.string.crit_op_6_atitle,
+                    description = R.string.crit_op_6_usage
+                )
+            ),
             victoryPoints = R.string.crit_op_6_victory
         ),
 
         CritOp(
             id = "critop_7",
             number = 7,
-            title = "Download",
+            title = "Signal Pulse",
             missionActions =listOf(
                 Ability(
                 title = null,
@@ -101,33 +114,22 @@ object CritOpsRepository {
         CritOp(
             id = "critop_8",
             number = 8,
-            title = "Data",
+            title = "UNLOCK ARCHEOTECH",
             missionActions = listOf(
                 Ability(
                     title = null,
                     usage = R.string.crit_op_8_atitle,
                     description = R.string.crit_op_8_usage
-                ),
-                Ability(
-                    title = null,
-                    usage = R.string.crit_op_8_atitle2,
-                    description = R.string.crit_op_8_usage2
                 )
             ),
+            additionalRules = R.string.crit_op_8_aditional,
             victoryPoints = R.string.crit_op_8_victory
         ),
 
         CritOp(
             id = "critop_9",
             number = 9,
-            title = "Reboot",
-            missionActions =listOf(
-                Ability(
-                title = null,
-                usage = R.string.crit_op_9_atitle,
-                description = R.string.crit_op_9_usage
-            )
-            ),
+            title = "SEQUENCE CODE",
             additionalRules = R.string.crit_op_9_aditional,
             victoryPoints = R.string.crit_op_9_victory
         ),

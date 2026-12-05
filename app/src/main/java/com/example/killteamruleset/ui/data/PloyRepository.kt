@@ -704,6 +704,66 @@ object PloyRepository {
             )
         ),
 
+        "LoD" to listOf(
+            Ploy(
+                id = "damnation_bolts",
+                name ="DAMNATION BOLTS",
+                type = PloyType.STRATEGY,
+                lore = R.string.damnation_bolts_lore,
+                description = R.string.damnation_bolts_description
+            ),
+            Ploy(
+                id = "burning_malice",
+                name = "BURNING MALICE",
+                type = PloyType.STRATEGY,
+                lore = R.string.burning_malice_lore,
+                description = R.string.burning_malice_description
+            ),
+            Ploy(
+                id = "undying_revenants",
+                name = "UNDYING REVENANTS",
+                type = PloyType.STRATEGY,
+                lore = R.string.undying_revenants_lore,
+                description = R.string.undying_revenants_description
+            ),
+            Ploy(
+                id = "supernatural_might",
+                name = "SUPERNATURAL MIGHT",
+                type = PloyType.STRATEGY,
+                lore = R.string.supernatural_might_lore,
+                description = R.string.supernatural_might_description
+            ),
+
+            Ploy(
+                id = "strike_fear",
+                name = "STRIKE FEAR",
+                type = PloyType.FIREFIGHT,
+                lore = R.string.strike_fear_lore,
+                description = R.string.strike_fear_description
+            ),
+            Ploy(
+                id = "eternal_martyrs",
+                name = "ETERNAL MARTYRS",
+                type = PloyType.FIREFIGHT,
+                lore = R.string.eternal_martyrs_lore,
+                description = R.string.eternal_martyrs_description
+            ),
+            Ploy(
+                id = "spectral_forms",
+                name = "SPECTRAL FORMS",
+                type = PloyType.FIREFIGHT,
+                lore = R.string.spectral_forms_lore,
+                description = R.string.spectral_forms_description
+            ),
+            Ploy(
+                id = "the_emperors_wrath",
+                name = "THE EMPEROR WRATH",
+                type = PloyType.FIREFIGHT,
+                lore = R.string.the_emperors_wrath_lore,
+                description = R.string.the_emperors_wrath_description
+            )
+        ),
+
         "novitiates" to listOf(
             // ── Novitiates STRATEGY ──
             Ploy(

@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--Legion of the Damned-->
+
+    <string name="grasp_of_reality_usage"><![CDATA[
+        Pasiva
+]]></string>
+
+    <string name="grasp_of_reality_description"><![CDATA[
+        Aumenta el nivel de **PYROMORTIS** de este Operativo en 1. Siempre que este Operativo haga un
+        counteract, puedes cambiar su orden primero.
+]]></string>
+
+    <string name="burning_vanguard_usage"><![CDATA[
+        Pasiva
+]]></string>
+
+    <string name="burning_vanguard_description"><![CDATA[
+        Cuando este Operativo se materialice, ignora la regla de arma **Heavy** de sus armas
+        hasta el final de esa activación.
+]]></string>
+
+    <string name="LoD_iconbearer_usage"><![CDATA[
+        Pasiva
+]]></string>
+
+    <string name="LoD_iconbearer_description"><![CDATA[
+        Siempre que determines el control de un marcador, trata el stat de APL de este Operativo como 1 más alto.
+        Ten en cuenta que esto no es un cambio a su stat de APL, y cualquier cambio es acumulativo con esto.
+]]></string>
+
+    <string name="vexila_mortis_usage"><![CDATA[
+        Pasiva
+]]></string>
+
+    <string name="vexila_mortis_description"><![CDATA[
+        Una vez por turno, cuando un Operativo **LEGION OF THE DAMNED** aliado visible para y
+        a 6\" o menos de este Operativo sea activado o se materialice, puedes usar esta regla. Si
+        lo haces, hasta el final del turno, aumenta el nivel de **PYROMORTIS** de ese Operativo aliado
+        en 1.
+]]></string>
+
+    <string name="flaming_vengeance_usage"><![CDATA[
+        Pasiva
+]]></string>
+
+    <string name="flaming_vengeance_description"><![CDATA[
+Cuando este Operativo se materialice, puedes hacer una de las siguientes opciones:\n
+\n
+• Este Operativo es tratado como si realizara la acción **DASH** en lugar de la acción **REPOSITION**.
+tomando precedencia sobre la regla **Arrive in Time of Need**.\n
+\n
+• Aumenta el nivel de **PYROMORTIS** de este Operativo en 1 hasta el final de esa activación.
+]]></string>
+
+
+
+    <!--Faction Rules-->
+    <string name="pyromortis_lore"><![CDATA[
+Clasificado
+    ]]></string>
+    <string name="pyromortis_description"><![CDATA[
+Cada Operativo **LEGION OF THE DAMNED** aliado tiene un nivel de **PYROMORTIS**. El nivel es igual al número
+del turno actual (hasta un máximo de 4). Cada Operativo **LEGION OF THE DAMNED** aliado tiene reglas
+adicionales determinadas por su nivel de **PYROMORTIS**. Estas son acumulativas. El nivel de **PYROMORTIS** de un Operativo
+**LEGION OF THE DAMNED** aliado no puede ser mayor que 4, y no puede aumentar más de 1 por encima del
+número del turno.
+    ]]></string>
+
+    <string name="arrive_in_time_lore"><![CDATA[
+Se dice que la Legión de los Condenados aparece como si se materializara del aire cuando los ciudadanos y soldados
+del Imperio se encuentran en su mayor peligro.
+    ]]></string>
+    <string name="arrive_in_time_description"><![CDATA[
+Al desplegar un kill team de la **LEGION OF THE DAMNED** antes de la batalla, un Operativo **LEGION OF THE DAMNED
+SERGEANT** y otro Operativo **LEGION OF THE DAMNED** deben desplegarse normalmente. Todos los
+demás Operativos **LEGION OF THE DAMNED** aliados deben desplegarse en reserva: colócalos a un lado en lugar
+de en la Killzone.\n
+\n
+Como un **STRATEGIC GAMBIT** en el primer, segundo y tercer turno, coloca dos de tus marcadores de Manifestación
+completamente dentro de tu rango de Manifestación. Tu rango de Manifestación es una cantidad de pulgadas horizontalmente
+desde tu zona de despliegue igual al doble del número del turno actual.\n
+\n
+En la fase de Activaciones, los Operativos **LEGION OF THE DAMNED** aliados en reserva se activan normalmente,
+pero no pueden hacerlo hasta que no haya otros Operativos aliados en la Killzone elegibles para ser
+activados. Siempre que actives un Operativo en reserva, se materializa. Para hacerlo, ponlo
+en la Killzone en una ubicación donde pueda colocarse de la siguiente manera (ya no está en reserva):\n
+\n
+• Completamente dentro de tu rango de Manifestación y contesteando uno de tus marcadores de Manifestación,
+o completamente dentro de tu zona de despliegue.\n
+\n
+• Si se despliega fuera de tu zona de despliegue o dentro del rango de control de un Operativo enemigo, dale una
+orden de Engage; de lo contrario, dale una orden de tu elección.\n
+\n
+El Operativo es tratado como si realizara la acción **REPOSITION** (gasta AP normalmente). Luego, retira
+uno de tus marcadores de Manifestación (debe ser el que esté dentro del rango de control de ese Operativo, a menos que ese Operativo
+se haya desplegado completamente dentro de tu zona de despliegue), luego continúa su activación normalmente.\n
+\n
+No puedes desplegar más de dos Operativos por turno como resultado de esta regla, y una vez que lo hayas
+hecho, Todos los demás Operativos **LEGION OF THE DAMNED** aliados en reserva pasar a estar activados/expended.
+    ]]></string>
+
+    <!--Equipment-->
+
+    <string name="gheist_shells_lore"><![CDATA[
+Clasificado
+]]></string>
+
+    <string name="gheist_shells_description"><![CDATA[
+Una vez por turno, cuando un Operativo **LEGION OF THE DAMNED** aliado esté realizando la acción **Shoot**
+y selecciones una Bolt Pistol o Boltgun, puedes usar esta regla. Si lo haces, hasta el final de la
+acción, esa arma tiene la regla de arma Saturate y 1\" Devastating 1.
+]]></string>
+
+    <string name="imperial_tarot_lore"><![CDATA[
+Clasificado
+]]></string>
+
+    <string name="imperial_tarot_description"><![CDATA[
+Al inicio de cada **STRATEGIC PHASE**, lanza tres D6; si dos o más resultados son iguales, ganas
+1CP. Si tres resultados son iguales, o una vez que hayas ganado 2CP por esta regla, no puedes
+usar esta regla durante el resto de la batalla.
+]]></string>
+
+    <string name="lod_seals_lore"><![CDATA[
+Clasificado
+]]></string>
+
+    <string name="lod_seals_description"><![CDATA[
+Una vez por turno, cuando un Operativo **LEGION OF THE DAMNED** aliado esté disparando, combatiendo o
+retaliando, si lanzas dos o más fallos, puedes descartar uno de ellos para conservar otro como un
+éxito normal en su lugar.
+]]></string>
+
+    <string name="ghostly_flames_lore"><![CDATA[
+Clasificado
+]]></string>
+
+    <string name="ghostly_flames_description"><![CDATA[
+Una vez por turno, cuando un Operativo enemigo termine la acción **Charge** con Operativos **LEGION OF THE DAMNED**
+aliados dentro de su rango de control, puedes usar esta regla. Si lo haces, inflige D3 de daño a ese Operativo
+enemigo.
+]]></string>
+
+
+    <!--Ploys-->
+    <string name="damnation_bolts_lore"><![CDATA[
+Espíritus de fuego vengativo guían cada proyectil disparado por los guerreros espectrales.
+    ]]></string>
+    <string name="damnation_bolts_description"><![CDATA[
+Siempre que un Operativo **LEGION OF THE DAMNED** aliado esté disparando con una Bolt Pistol o Boltgun: si
+su nivel de **PYROMORTIS** es igual o mayor que el stat de APL del objetivo, el arma de ese Operativo aliado
+tiene la regla **Lethal 5+**.
+    ]]></string>
+
+    <string name="burning_malice_lore"><![CDATA[
+Llamas etéreas saltan del arma al enemigo, consumiendo todo a su paso.
+    ]]></string>
+    <string name="burning_malice_description"><![CDATA[
+Ganas una cantidad de puntos de Malicia igual al número del turno actual (hasta un máximo de 4). Siempre que un Operativo
+**LEGION OF THE DAMNED** aliado esté disparando o combatiendo contra un Operativo enemigo, después de
+lanzar tus dados de ataque, pero antes de los re-rolls, si la cantidad de tus éxitos es menor que el nivel de
+**PYROMORTIS** de ese Operativo aliado, puedes gastar uno de tus puntos de Malicia para re-rollear uno de tus dados de ataque. Al final
+del turno, descarta tus puntos de Malicia.
+    ]]></string>
+
+    <string name="undying_revenants_lore"><![CDATA[
+Classified
+    ]]></string>
+    <string name="undying_revenants_description"><![CDATA[
+Un Operativo **LEGION OF THE DAMNED** aliado puede recuperar inmediatamente hasta X heridas perdidas. X es el
+nivel de **PYROMORTIS** de ese Operativo.
+    ]]></string>
+
+    <string name="supernatural_might_lore"><![CDATA[
+Una fuerza sobrenatural fluye a través de los Astartes espectrales.
+    ]]></string>
+    <string name="supernatural_might_description"><![CDATA[
+Siempre que un Operativo **LEGION OF THE DAMNED** aliado esté combatiendo, añade 1 al stat de Ataques de sus armas
+de cuerpo a cuerpo (hasta un máximo de 5).
+    ]]></string>
+
+    <string name="strike_fear_lore"><![CDATA[
+La aterradora presencia de los Marines Espaciales espectrales infunde horror en los corazones de los mortales.
+    ]]></string>
+    <string name="strike_fear_description"><![CDATA[
+Usa esta Firefight ploy cuando un Operativo **LEGION OF THE DAMNED** aliado incapacite a un Operativo enemigo.
+Selecciona otro Operativo enemigo visible y a 3\" o menos de ese Operativo enemigo incapacitado (o viceversa).
+Sustrae 1 al stat de APL de ese Operativo hasta el final de su siguiente activación.
+    ]]></string>
+
+    <string name="eternal_martyrs_lore"><![CDATA[
+Incluso cuando sus formas físicas se quiebran, los guerreros fantasmales luchan con implacable furia.
+    ]]></string>
+    <string name="eternal_martyrs_description"><![CDATA[
+Usa esta Firefight ploy al final de la activación de un Operativo **LEGION OF THE DAMNED** aliado, si
+tiene una orden de Engage y no falló una prueba de desmaterialización (la regla de facción **Pyromortis** toma la prueba
+primero si corresponde). Inflige D3 de daño **PSYCHIC** a ese Operativo aliado y a cada Operativo enemigo visible
+y a 2\" o menos de él (lanza el dado para cada uno).
+    ]]></string>
+
+    <string name="spectral_forms_lore"><![CDATA[
+Clasificado
+    ]]></string>
+    <string name="spectral_forms_description"><![CDATA[
+Usa esta firefight ploy durante la activación de un Operativo **LEGION OF THE DAMNED** aliado, cuando
+realice una acción en la que se mueva. Hasta el final de esa acción, sustrae 2\" de su stat de movimiento
+y ese Operativo puede moverse a través de elementos de terreno como si no estuvieran allí, pero debe terminar
+esos movimientos en una ubicación donde pueda colocarse.
+    ]]></string>
+
+    <string name="the_emperors_wrath_lore"><![CDATA[
+Clasificado
+    ]]></string>
+    <string name="the_emperors_wrath_description"><![CDATA[
+Usa esta firefight ploy después de lanzar tus dados de ataque para un Operativo **LEGION OF THE DAMNED** aliado.
+Si está disparando, combatiendo o retaliando contra un Operativo enemigo que esté dentro de tu
+territorio: las armas de ese Operativo aliado tienen la regla de arma **Ceaseless** hasta el final de esa
+secuencia. Si es una activación en la que ese Operativo aliado también se materializó, sus armas
+tienen la regla de arma **Relentless** hasta el final de la secuencia en su lugar.
+    ]]></string>
+
+</resources>

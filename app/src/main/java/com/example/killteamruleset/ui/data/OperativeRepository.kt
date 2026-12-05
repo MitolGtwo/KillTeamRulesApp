@@ -21,6 +21,7 @@ import com.example.killteamruleset.ui.data.Empire.list.HunterClade.HunterCladeOp
 import com.example.killteamruleset.ui.data.Empire.list.ImperialNavyBreachers.NavybreachersOperatives
 import com.example.killteamruleset.ui.data.Empire.list.InquisitorialAgents.InquisitorialOperatives
 import com.example.killteamruleset.ui.data.Empire.list.Karskin.KasrkinOperatives
+import com.example.killteamruleset.ui.data.Empire.list.LegionDanmed.lodOperatives
 import com.example.killteamruleset.ui.data.Empire.list.Novitiates.NovitiatesOperatives
 import com.example.killteamruleset.ui.data.Empire.list.PhobosStrikeTeam.PhobosOperatives
 import com.example.killteamruleset.ui.data.Empire.list.Ratlings.RatlingsOperatives
@@ -81,6 +82,7 @@ object OperativeRepository {
             "inquisitorial_agents" -> InquisitorialOperatives
             "kasrkin"-> KasrkinOperatives
             "kommandos" -> KommandosOperatives
+            "LoD" -> lodOperatives
             "legionaries" -> LegionariesOperatives
             "mandrakes" -> MandrakesOperatives
             "murderwing" -> MurdewingOperatives

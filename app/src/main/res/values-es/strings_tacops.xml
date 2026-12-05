@@ -2,300 +2,319 @@
 <resources>
 
     <!--Tacops-->
-    <string name="recon_01_reveal"><![CDATA[
-    La primera vez que un Operativo aliado realiza la acción de Scout.
-]]></string>
 
-    <string name="recon_01_usage"><![CDATA[
+    <string name="recon_01_reveal">
+        La primera vez que un Operativo aliado realice la acción Scan Enemies.
+    </string>
+    <string name="recon_01_usage">
+        1 AP
+    </string>
+    <string name="recon_01_description">
+        <![CDATA[
+Coloca uno de tus marcadores de misión Scanner dentro del rango de control del Operativo activo. Ese marcador gana
+una cantidad de puntos de Scan igual al stat de APL total no modificado de los Operativos enemigos a 4\" de él.
 
-    1 AP / Firefight Phase
-
-]]></string>
-    <string name="recon_01_description"><![CDATA[
-
-    Selecciona un Operativo enemigo visible y que este a mas de 6\" de el Operativo activo.\n
-    \nEse Operativo enemigo esta ahora siendo monitoreado hasta la Ready step del la
-    siguiente Strategy phase.\n\n
-    Un Operativo no puede realizar esta acción mientras tenga una orden de **Engage**,
-    durante el primer turno, o  si esta en la zona de control de un enemigo.
-
-]]></string>
-    <string name="recon_01_victory"><![CDATA[
-
-    Al final de cada turno después del primero. por cada Operativo enemigo monitorado, que sea
-    visible a cualquier Operativo aliado (No tiene que ser el que hizo la accion de Scout), tu
-    ganas 1VP.\n
-    \nNo puedes ganar mas de 2VP por esta TacOp por turno.
-
-]]></string>
+\n\nUn Operativo no puede realizar esta acción durante el primer turno, mientras esté dentro del rango de control
+de un Operativo enemigo, a 6\" de otro de tus marcadores de misión Scanner, o si los Operativos
+aliados ya realizaron esta acción dos veces durante la batalla.]]>
+    </string>
+    <string name="recon_01_victory">
+        <![CDATA[
+        Al final de cada turno después del primero, puedes retirar cualquiera de tus marcadores
+        de misión Scanner que controlen los Operativos aliados. Si la cantidad total de puntos de Scan en esos
+        marcadores de misión era 6 o más, obtienes 1VP. Si el total era 8 o más, obtienes 2VP en su lugar.]]>
+    </string>
 
 
-    <string name="recon_02_reveal"><![CDATA[
+    <string name="recon_02_reveal">
+        La primera vez que uses este STRATEGIC GAMBIT.
+    </string>
 
-    La primera vez que ganas VP por uso de esta TacOp.
+    <string name="recon_02_additional">
+        <![CDATA[
+        Como un STRATEGIC GAMBIT en cada turno después del primero, coloca dos de tus marcadores
+        de misión Flare Site:\n
+        \n
+        • Completamente dentro del territorio de tu oponente.\n
+        • A más de 2\" de la línea central y de los bordes neutrales de la Killzone.\n
+        • A más de 3\" de tus otros marcadores Flare Site.]]>
+    </string>
 
-]]></string>
-    <string name="recon_02_usage"><![CDATA[
-
-    1 APL / Firefight Phase
-
-]]></string>
+    <string name="recon_02_usage">
+        1 APL
+    </string>
     <string name="recon_02_description">
-        <![CDATA[Si el Operativo activo controla un objetivo donde no se haya hecho la accion **RETRIEVE**
-por Operativos aliados, al momento de usar esa accion, este Operativo empieza a cargar uno de
-tus  tokens **RETRIEVAL**, ese objetivo no puede generar otro token **RETRIEVAL**.\n
-\nOperativos aliados puede hacer la **Pick Up Marker** accion en tu token **RETRIEVAL**.
+        <![CDATA[
+        Uno de tus marcadores de misión Flare Site que dispute el Operativo activo es encendido.
 
-\n\nUn Operativo no puede realizar esta accion durante el primer turno, mientras este en rango
-de control de un Operativo enemigo, o si ya esta cargando un token.
+        \n\nUn Operativo no puede realizar esta acción durante el primer turno, mientras esté dentro
+        del rango de control de un Operativo enemigo, o si ese marcador ya ha sido encendido durante la batalla.
 
-]]></string>
-    <string name="recon_02_victory"><![CDATA[
-    La primera vez que un Operativo aliado hace la accion **RETRIEVAL** en un objetivo, ganas 1VP.\n
-    \nPor cada token de **RETRIEVAL** que Operativos aliados esten cargando al final de la batalla,
-    ganas 1VP
-
-]]></string>
-
-    <string name="recon_03_reveal"><![CDATA[
-
-    Como **STRATEGIC GAMBIT**.
-
-]]></string>
-    <string name="recon_03_additional"><![CDATA[
-    Divide el mapa con una linea vertical que pase por el centro del mapa, y que toque los bordes
-    de ambos territorios de los jugadores, cada lado (izquierdo y derecho) se vuelve un Flanco.\n
-
-    Un Operativo tanto Aliado como Enemigo, discute el flanco si cumple estos requisitos:\n
-    \n
-    *Esta completamente dentro del territorio enemigo.\n
-    *Esta completamente en el Flanco (lado izquierdo o derecho).\n
-    *No esta en la zona de control de un Operativo enemigo.\n
-\n
-    Un Operativo gana control del Flanco si tiene operativos en el Flanco enemigo con un valor
-    total de APLs mayor al valol total de APLs del oponente en el mismo flanco y en tu territorio.
-
-]]></string>
-    <string name="recon_03_victory"><![CDATA[
-
-    Despues de revelar esta TacOp, al final de cada turno despues del primero, por cada Flanco
-    que controlen Operativos aliados, ganas 1VP.\n
-
-    \nSi es el 4to turno, si Operativos aliados controlan un Flanco que hayan controlado desde
-    el final del 3er turno, ganas 2VP.\n
-
-    \nNo puedes gamar mas de 2VP por turno con esta TacOp.
+]]>
+    </string>
+    <string name="recon_02_victory">
+        <![CDATA[Siempre que uno de tus marcadores de misión Flare Site sea encendido, obtienes 1VP.\n
+        \nNo puedes obtener más de 2VP por este TacOp por turno.]]>
+    </string>
 
 
-]]></string>
-
-    <string name="security_01_reveal"><![CDATA[
-
-    Cuando realizes la accion **PLANT BANNER**.
-
-]]></string>
-
-    <string name="security_01_usage"><![CDATA[
-
-    1 APL / Firefight Phase
-
-]]></string>
-    <string name="security_01_description"><![CDATA[Pon tu marcador de bandera dentro del rango de
-    control del Operativo que realice esta accion,
-    el marcador tiene que estar completamente dentro del territorio enemigo y a mas de 5\" de bordes
-    neutrales del mapa. Operativos pueden hacer la accion **Pick Up** en ese marcador.
-
-    \n\nUn Operativo no puede realizar esta accion durante el primer turno, si el Operativo esta en
-    rango de control de un Operativo enemigo, o si un Operativo aliado ya realizo la accion de **PLANT BANNER**.
-
-]]></string>
-    <string name="security_01_victory"><![CDATA[
-
-    Al final de cada turno despues del primero, si tu marcador de bandera esta completamente dentro
-    del territorio enemigo, y Operativos aliados lo controlan, ganas 1VP; si esto es verdad y no hay
-    Operativos enemigos disputando el marcador, ganas 2VP en su lugar.\n
-    \nTu marcador de bandera tiene que estar en el mapa para ganar puntos (no cuenta si esta siendo cargado por Operativos)
-
-]]></string>
+    <string name="recon_03_reveal">
+        La primera vez que uses este STRATEGIC GAMBIT.
+    </string>
+    <string name="recon_03_additional">
+        <![CDATA[Como un STRATEGIC GAMBIT en cada turno después del primero, selecciona tres Operativos
+        aliados. No puedes seleccionar Operativos que sean ignorados para la kill op. Tu oponente luego
+        selecciona dos de esos Operativos para que sean tus Scouts en el turno. Si solo hay
+        uno o dos Operativos aliados que no estén incapacitados, automáticamente se convierten en tus Scouts.]]>
+    </string>
+    <string name="recon_03_victory">
+        <![CDATA[
+Al final de cada turno después del primero, si ambos Scouts están completamente dentro del territorio
+de tu oponente, no dentro del rango de control de Operativos enemigos, y no a 6\" o menos uno del otro, obtienes
+1VP.\n
+\nAl final de cada turno después del primero, por cada uno de tus Scouts que esté a 4\" o menos de la
+zona de despliegue de tu oponente, no dentro del rango de control de Operativos enemigos, y no a 6\" o menos uno del otro,
+obtienes 1VP.
+\n\nNo puedes obtener más de 2VP por este TacOp por turno.]]>
+    </string>
 
 
-    <string name="security_02_reveal"><![CDATA[
+    <string name="security_01_reveal">
+        La primera vez que uses este STRATEGIC GAMBIT.
+    </string>
 
-    La primera vez que un Operativo aliado es incapacitado mientras disputa un objetivo
+    <string name="security_01_additional">
+       <![CDATA[
+       Como un STRATEGIC GAMBIT en cada turno después del primero, selecciona tres Operativos aliados.
+       No puedes seleccionar Operativos que sean ignorados para la kill op. Tu oponente luego selecciona dos de
+       esos Operativos para que sean tus Seekers durante el turno. Si solo hay uno o dos Operativos
+       aliados que no estén incapacitados, automáticamente se convierten en tus Seekers.
+]]>
+    </string>
 
-]]></string>
-    <string name="security_02_additional"><![CDATA[
-    Cuando un Operativo aliado es incapacitado mientras disputa un objetivo, ese objetivo
-    gana uno de tus marcadores de **Martir.** Note que esto solo pasa la primera vez que un Operativo
-    es incapacitado (Ej Hierotek Circle).
-
-]]></string>
-    <string name="security_02_victory"><![CDATA[
-
-    Al final de cada turno despues del primero, si un Operativo aliado disputa un objetivo
-    que tenga uno o mas marcadores de **Martir**, puedes remover cualquiera de esos marcadores.\n
-    Por cada marcador que remuevas de esta forma, ganas 1VP; si el Operativo aliado tambien controla
-    ese marcador, ganas 2VP en su lugar.\n
-    \nNo puede ganar mas de 2VP por uso de esta TacOp por turno.
-
-]]></string>
+    <string name="security_01_victory">
+        Al final de cada turno después del primero, por cada marcador de objetivo disputado
+        por uno o más Operativos Seekers aliados que no estén dentro del rango de control de Operativos enemigos,
+        obtienes 1VP. Ten en cuenta que cada Seekers debe disputar un objetivo diferente para obtener 2VP de este
+        TacOp.
+    </string>
 
 
-    <string name="security_03_reveal"><![CDATA[
+    <string name="security_02_reveal">
+        Como un STRATEGIC GAMBIT en el segundo turno.
+    </string>
 
-    La primera vez que seleccionas a un Operativo como **Mensajero**.
+    <string name="security_02_victory">
+        <![CDATA[
+        Al final de cada turno después del primero, si ningún Operativo enemigo está completamente dentro de tu
+        territorio, obtienes 1VP.\n
+        \n
+        Al final de cada turno después del primero, si el stat de APL total de Operativos aliados
+        a 1\" o menos de la línea central es mayor que el de los Operativos enemigos, obtienes 1VP.
+]]>
+    </string>
 
-]]></string>
-    <string name="security_03_additional"><![CDATA[
 
-    Como **STRATEGIC GAMBIT** en cada turno despues del primero, selecciona un Operativo aliado
-    para ser tu **Mensajero** hasta el inicio del siguiente turno. No puedes seleccionar un Operativo
-    que ya hayas seleccionado previamente en la batalla o un Operativo que sea ignorado para la Kill Op.
+    <string name="security_03_reveal">
+        La primera vez que uses este STRATEGIC GAMBIT.
+    </string>
+    <string name="security_03_additional">
+        <![CDATA[
+        Como un STRATEGIC GAMBIT en el segundo turno, coloca tu marcador de misión Ritual Site en
+        la Killzone. Debe colocarse completamente dentro del territorio de tu oponente, y no puede estar a
+        5\" o menos de un borde neutral de la Killzone.\n
+        \n
+        Siempre que determines el control de tu marcador Ritual Site, ignora a los Operativos aliados dentro del
+        rango de control de Operativos enemigos (tu oponente determina el control normalmente).
 
-]]></string>
-    <string name="security_03_victory"><![CDATA[
-
-    Al final de cada turno despues del primero, si tu **Mensajero** esta Completamente dentro del territorio
-    enemigo, y no esta en rango de control de un Operativo enemigo, ganas 1VP; si esto es verdad y tu
-    mensajero no ha recibido daño durante este turno, ganas 2VP en su lugar.
-
-]]></string>
+]]>
+    </string>
+    <string name="security_03_victory">
+        <![CDATA[
+        Al final de cada turno después del primero, si Operativos aliados controlan tu marcador de misión
+        Ritual Site, obtienes 1VP; si esto es cierto y ningún Operativo enemigo disputa ese marcador, obtienes
+        un 1VP adicional.
+]]>
+    </string>
 
 
 
-    <string name="seek_and_destroy_01_reveal"><![CDATA[
 
-    La primera vez que un Operativo enemigo es incapacitado mientras dispute un objetivo,
-     o la primera vez que un Operativo aliado realiza la accion de **CLEAR** (lo que suceda primero).
+    <string name="seek_and_destroy_01_reveal">
+        <![CDATA[
+        La primera vez que coloques un marcador Trophy.
+        ]]>
+    </string>
+
+    <string name="seek_and_destroy_01_usage">
+        1 APL
+    </string>
+    <string name="seek_and_destroy_01_description">
+        <![CDATA[
+        Retira uno de tus marcadores Trophy que controle el Operativo activo.
+        \n\n Un Operativo no puede realizar esta acción durante el primer turno o mientras esté dentro del
+        rango de control de un Operativo enemigo.
+]]>
+    </string>
+    <string name="seek_and_destroy_01_additional">
+        <![CDATA[
+        Hasta seis veces por batalla, siempre que un Operativo enemigo que no sea ignorado para la
+        kill op sea incapacitado, puedes usar esta regla. Si lo haces, antes de ser retirado de la Killzone,
+        coloca uno de tus marcadores de misión Trophy dentro de su rango de control.
 
 ]]></string>
-
-    <string name="seek_and_destroy_01_usage"><![CDATA[
-
-    1 APL / Firefight Phase
-
-]]></string>
-    <string name="seek_and_destroy_01_description"><![CDATA[
-    Un objetivo que el Operativo activo controle, es **CLEAR** por el resto del turno.
-
-    \n\nUn Operativo no puede realizar esta accion mientras esta en rango de control de un Operativo
-    enemigo.
-]]></string>
-    <string name="seek_and_destroy_01_additional"><![CDATA[
-    Cuando un Operativo enemigo esta disputando un objetivo este esta SWEPT hata el inicio del proximo turno.
-]]></string>
-    <string name="seek_and_destroy_01_victory"><![CDATA[
-Al final de cada turno despues del primero, si el objetivo central es CLEARED y Operativos enemigos no lo
-contestean, ganas 1VP. Si ese marcador tambien esta SWEPT, ganas 2 VP en su lugar.\n
-\n
-Si Operativos aliados controlan objetivos que esten SWEPT, ganas 1VP.\n
-\n
-No puedes ganar mas de 2VP por esta TacOp por turno.
-]]></string>
-
-    <string name="seek_and_destroy_02_reveal"><![CDATA[
-
-    La primera vez que ganas VP por esta TacOp
-
-]]></string>
-    <string name="seek_and_destroy_02_victory"><![CDATA[
-    Cuando un Operativo aliado incapacita a un Operativo enemigo, si ese Operativo aliado esta a
-    6\" de la zona de despliegue de tu enemigo, ganas 1VP; si esto es verdad, y el Operativo enemigo
-    tiene una cantidad total de 12 Heridas o mas, ganas 2VP en su lugar.\n
-    \nNo puedes ganar mas de 2VP por esta TacOp por turno.
-]]></string>
-
-    <string name="seek_and_destroy_03_reveal"><![CDATA[
-
-    La primera vez que un Operativo enemigo es incapacitado por un Operativo aliado.
-
-]]></string>
-    <string name="seek_and_destroy_03_additional"><![CDATA[
-
-    Cada vez que un Operativo aliado incapacita un Operativo enemigo, ese Operativo aliado gana
-    un token de Dominacion, o dos tokens de dominacion si ese Operativo tenia una estadistica de heridas
-    de 12 o mas.
-
-]]></string>
-    <string name="seek_and_destroy_03_victory"><![CDATA[
-    Al final del 3er y 4to turno, puedes remover tokens de Dominacion de Operativos aliados que esten
-    en el campo y que no esten incapacitados. Por cada uno que remuevas, ganas 1VP.
-    \n
-    \nNo puedes ganar mas de 3VP por esta TacOp por turno.
+    <string name="seek_and_destroy_01_victory">
+        <![CDATA[
+        Siempre que un Operativo aliado realice la acción Claim Trophy, obtienes 1VP.
+        \n
+        \nNo puedes obtener más de 2VP por este TacOp por turno.
 ]]></string>
 
 
-    <string name="infiltration_01_reveal"><![CDATA[
+    <string name="seek_and_destroy_02_reveal">
+        La primera vez que uses este STRATEGIC GAMBIT.
+    </string>
 
-    La primera vez que ganas VP con esta TacOp.
-
-]]></string>
-    <string name="infiltration_01_additional"><![CDATA[
-    Un Operativo enemigo es **Observado** si:\n
-    \nEs un objetivo valido para un Operativo aliado a 6\" de distancia.\n
-    \nEse Operativo aliado tiene que tener una orden de **Conceal**\n
-    \nNo puede ser un objetivo valido para el Operativo enemigo que esta intentando Localizar.
-   \n\nNo puede realizar esto mientras este en rango de control de un Operativo enemigo.
-]]></string>
-    <string name="infiltration_01_victory"><![CDATA[
-    Al final de cada turno despues del primero.\n
-    \n*Si un Operativo enemigo esta siendo **Observado**, ganas 1VP, o 2VP si este es el 4to turno.\n
-    \n*Si dos o mas Operativos enemigos estan siendo Localizados, ganas 2VP.\n
-    \nNo puedes ganar mas de 2VP usando esta TacOp por turno.
-]]></string>
-
-
-    <string name="infiltration_02_reveal"><![CDATA[
-
-    La primera vez que un Operativo enemigo es incapacitado.
-
-]]></string>
-    <string name="infiltration_02_additional"><![CDATA[
-    Cuando un Operativo enemigo es incapacitado, antes de que sea removido del campo de batalla,
-    pon uno de tus marcadores de **Inteligencia** dentro del rango de control de ese Operativo enemigo.\n
-
-    \nOperativos aliados pueden realizar la accion de **Pick up marker** en ese marcador de **Inteligencia**,
-    por el proposito de esta mision, un Operativo puede cargar 2 marcadores de inteligencia, o 1 marcador
-    de inteligencia y cualquier otro marcador al mismo tiempo.
-
-]]></string>
-    <string name="infiltration_02_victory"><![CDATA[
-    Al final de cada turno despues del primero, si cualquier Operativo esta cargando un cualquier cantidad
-    de marcadores de **Inteligencia**, ganas 1VP.\n
-    \nAl final de la batalla, por cada marcador de **Inteligencia** que un Operativo aliado este cargando, ganas 1VP.
-]]></string>
-
-    <string name="infiltration_03_reveal"><![CDATA[
-
-    La primera vez que un Operativo aliado realiza la accion **PLANT DEVICE**.
+    <string name="seek_and_destroy_02_additional">
+        <![CDATA[
+        Como un STRATEGIC GAMBIT en el segundo turno, coloca tus tres marcadores de misión Ceremony
+        en la zona. No se pueden colocar a 4\" o menos uno del otro.\n
+        \nSiempre que un Operativo enemigo sea incapacitado, selecciona uno de tus marcadores de misión Ceremony
+        a 3\" o menos de él que no esté ensangrentado para que pase a estar ensangrentado.
 
 ]]></string>
 
-    <string name="infiltration_03_usage"><![CDATA[
+    <string name="seek_and_destroy_02_usage">
+        1 APL
+    </string>
 
-    1 AP / Firefight Phase
+    <string name="seek_and_destroy_02_description">
+    <![CDATA[
+        Uno de tus marcadores de misión Ceremony ensangrentados que dispute el Operativo activo pasa a estar también
+        Anointed.
+        \n\n Un Operativo no puede realizar esta acción dentro del rango de control de un Operativo enemigo.
+]]>
+</string>
+    <string name="seek_and_destroy_02_victory">
+        <![CDATA[
+        Al final de la batalla, por cada uno de tus marcadores de misión Ceremony que esté ensangrentado, obtienes
+        1VP. Por cada uno de esos marcadores que esté también Anointed, obtienes un 1VP adicional.
+]]>
+
+    </string>
+
+
+    <string name="seek_and_destroy_03_reveal">
+        La primera vez que uses este STRATEGIC GAMBIT.
+    </string>
+
+    <string name="seek_and_destroy_03_additional">
+        <![CDATA[
+Como un STRATEGIC GAMBIT en cada turno después del primero, selecciona tres Operativos enemigos. No
+puedes seleccionar Operativos que sean ignorados para la kill op. Tu oponente luego selecciona dos de esos
+Operativos para que sean tus objetivos en el turno. Si solo hay uno o dos Operativos enemigos que
+no estén incapacitados, automáticamente se convierten en tus objetivos.
 
 ]]></string>
-    <string name="infiltration_03_description"><![CDATA[
-Un objetivo controlado por el Operativo activo gana uno de tus marcadores de **Dispositivo**.
+    <string name="seek_and_destroy_03_victory">
+        <![CDATA[
+        Siempre que un Operativo aliado incapacite a uno de tus objetivos para este turno,
+        obtienes 1VP.
+]]>
+    </string>
 
-\n\nUn Operativo no puede realizar esta accion durante el primer turno, mientras este en rango de control
-de un Operativo enemigo, o si ese objetivo ya tiene un marcador de **Dispositivo**.
 
-]]></string>
+    <string name="infiltration_01_reveal">
+        La primera vez que un Operativo aliado realice la acción Sabotage.
+    </string>
 
-    <string name="infiltration_03_additional"><![CDATA[
-NONE
-]]></string>
+    <string name="infiltration_01_additional">
+        <![CDATA[
+        Al final de cada turno, cada uno de tus marcadores de misión Sabotage que controlen
+        los Operativos enemigos queda desactivado hasta que los Operativos aliados lo controlen.
+]]>
+    </string>
 
-    <string name="infiltration_03_victory"><![CDATA[
-    Al final de cada turno despues del primero:\n
-    \n*Si el Objetivo en la zona de tu oponente tiene un marcador de **Dispositivo**, ganas 1VP.\n
-    \n*Por cada otro objetivo que Operativos enemigos disputen y tengan un marcador de **Dispositivo**,
-    ganas 1VP.\n
-    \nNo puedes ganar mas de 2VP usando esta TacOp por turno.
+    <string name="infiltration_01_usage">
+        1 APL
+    </string>
+    <string name="infiltration_01_description">
+        <![CDATA[
+        Coloca uno de tus marcadores de misión Sabotage dentro del rango de control del Operativo activo, completamente
+        dentro del territorio de tu oponente, y a 1\" o menos de Terreno Pesado. No puede ser la misma
+        elemento de terreno que esté a 1\" o menos de otro de tus marcadores de misión Sabotage, ni la misma
+        habitación si es una Killzone que utiliza las reglas de Close Quarters.
 
-]]></string>
+        \n\nUn Operativo no puede realizar esta acción durante el primer turno, mientras esté dentro del rango
+        de control de un Operativo enemigo, o si los Operativos aliados ya han realizado esta acción dos veces.
+]]>
+    </string>
 
+    <string name="infiltration_01_victory">
+        <![CDATA[
+        Al final de cada turno después del primero, después de determinar los marcadores de Sabotage desactivados,
+        obtienes 1VP por cada uno de tus marcadores de Sabotage que no esté desactivado.
+]]>
+    </string>
+
+
+    <string name="infiltration_02_reveal">
+        La primera vez que un Operativo aliado realice la acción Place Device.
+    </string>
+    <string name="infiltration_02_additional">
+        Los Operativos pueden realizar la acción Pick Up Marker sobre tus marcadores de misión Device. Siempre que
+        un Operativo lo haga, ese marcador de misión queda destruido (retíralo de la batalla).
+
+    </string>
+
+    <string name="infiltration_02_usage">
+        1 APL
+    </string>
+
+    <string name="infiltration_02_description">
+        <![CDATA[
+        Coloca uno de tus marcadores de misión Device dentro del rango de control del Operativo activo.
+
+        \n\nUn Operativo no puede realizar esta acción durante el primer turno, mientras esté dentro del rango de
+        control de un Operativo enemigo, o si ya hay dos de tus marcadores de misión Device en
+        la Killzone o siendo transportados.
+
+]]>
+    </string>
+
+    <string name="infiltration_02_victory">
+        <![CDATA[
+        Al final de cada turno después del primero, por cada uno de tus marcadores de misión Device que
+        esté en la Killzone y a 4\" o menos de un Operativo enemigo, obtienes 1VP. No puede ser el mismo
+        Operativo enemigo para ambos marcadores de misión Device.
+
+]]>
+    </string>
+
+    <string name="infiltration_03_reveal">
+        La primera vez que un Operativo aliado realice la acción Intercept Enemy Plans.
+    </string>
+
+    <string name="infiltration_03_usage">
+        1 APL
+    </string>
+    <string name="infiltration_03_description">
+        <![CDATA[
+Selecciona un Operativo enemigo que sea un objetivo válido para y esté a 3\" o menos del Operativo activo. Ese
+Operativo enemigo queda interceptado hasta el final del turno y el Operativo activo pasa a estar
+transportando uno de tus marcadores Plan mission.
+
+\n\n Un Operativo no puede realizar esta acción durante el primer turno, mientras esté dentro del rango de control
+de un Operativo enemigo, si ya está transportando un marcador, si los Operativos aliados ya realizaron
+esta acción dos veces durante este turno, o si el Operativo seleccionado ya está interceptado.
+]]>
+    </string>
+
+    <string name="infiltration_03_victory">
+        <![CDATA[
+Al final de cada turno, retira tus marcadores de Plan mission (incluidos los que estén siendo transportados);
+por cada uno que controlen los Operativos aliados al hacerlo, obtienes 1VP.
+]]>
+    </string>
 
 </resources>

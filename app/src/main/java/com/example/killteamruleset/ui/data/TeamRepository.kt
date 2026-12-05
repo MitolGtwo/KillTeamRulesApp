@@ -165,6 +165,20 @@ object TeamRepository {
             quote = "Our strength is not ignoring the horrors, it is the opposite. The devastation we witness is our fuel to fight on."
         ),
         Team(
+            id = "LoD",
+            name = "Legion of the Damned",
+            alliance = Alliance.IMPERIUM,
+            ktstatus = "Classified",
+            type = TeamType.ELITE,
+            difficulty = "Medium",
+            archetypes = listOf(Archetypes.SEEK_AND_DESTROY,Archetypes.SECURITY),
+            factionRulesBackgroundRes = R.drawable.lod_faction_bg,
+            backgroundRes = R.drawable.lod_bg,
+            assemblyPdfAsset = "",
+            iconRes = R.drawable.lod_logo,
+            quote = "About Damn time"
+        ),
+        Team(
             id = "novitiates",
             name = "Novitiates",
             alliance = Alliance.IMPERIUM,

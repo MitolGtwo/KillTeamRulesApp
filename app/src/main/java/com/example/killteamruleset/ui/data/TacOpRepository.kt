@@ -22,11 +22,11 @@ object TacOpRepository {
         // RECON
         TacOp(
             id = "recon_01",
-            title = "SCOUT ENEMY MOVEMENT",
+            title = "SCAN ENEMY POSITION",
             archetype = Archetypes.RECON,
             reveal = R.string.recon_01_reveal,
             missionAction = Ability(
-                title = "SCOUT",
+                title = "SCAN ENEMIES",
                 usage = R.string.recon_01_usage,
                 description = R.string.recon_01_description
             ),
@@ -36,56 +36,51 @@ object TacOpRepository {
         ),
         TacOp(
             id = "recon_02",
-            title = "RETRIEVAL",
+            title = "FLARE SIGNAL",
             archetype = Archetypes.RECON,
             reveal = R.string.recon_02_reveal,
             missionAction = Ability(
-                title = "RETRIEVE",
+                title = "FLARE",
                 usage = R.string.recon_02_usage,
                 description = R.string.recon_02_description
             ),
-            additionalRules = null,
+            additionalRules = R.string.recon_02_additional,
 
             victoryPoints = R.string.recon_02_victory
         ),
         TacOp(
             id = "recon_03",
-            title = "FLANK",
+            title = "SCOUT AHEAD",
             archetype = Archetypes.RECON,
             reveal = R.string.recon_03_reveal,
             additionalRules = R.string.recon_03_additional,
 
             victoryPoints = R.string.recon_03_victory,
-            imageRes = R.drawable.flank_example
         ),
         // SECURITY
 
         TacOp(
             id = "security_01",
-            title = "PLANT BANNER",
+            title = "SEEKERS",
             archetype = Archetypes.SECURITY,
             reveal = R.string.security_01_reveal,
-            missionAction = Ability(
-                title = "PLANT BANNER",
-                usage = R.string.security_01_reveal,
-                description = R.string.security_01_description
-            ),
-            additionalRules = null,
+            missionAction = null,
+            additionalRules = R.string.security_01_additional,
 
             victoryPoints = R.string.security_01_victory
         ),
         TacOp(
             id = "security_02",
-            title = "MARTYRS",
+            title = "SECURE PERIMETER",
             archetype = Archetypes.SECURITY,
             reveal = R.string.security_02_reveal,
-            additionalRules = R.string.security_02_additional,
+            additionalRules = null,
 
             victoryPoints = R.string.security_02_victory
         ),
         TacOp(
             id = "security_03",
-            title = "ENVOY",
+            title = "RITUAL",
             archetype = Archetypes.SECURITY,
             reveal = R.string.security_03_reveal,
             additionalRules = R.string.security_03_additional,
@@ -94,11 +89,11 @@ object TacOpRepository {
         ),
         TacOp(
             id = "seek_and_destroy_01",
-            title = "SWEEP & CLEAR",
+            title = "TROPHIES",
             archetype = Archetypes.SEEK_AND_DESTROY,
             reveal = R.string.seek_and_destroy_01_reveal,
             missionAction = Ability(
-                title = "CLEAR",
+                title = "CLAIM TROPHY",
                 usage = R.string.seek_and_destroy_01_usage,
                 description = R.string.seek_and_destroy_01_description
             ),
@@ -107,15 +102,20 @@ object TacOpRepository {
         ),
         TacOp(
             id = "seek_and_destroy_02",
-            title = "ROUTE",
+            title = "BLOOD RITES",
             archetype = Archetypes.SEEK_AND_DESTROY,
             reveal = R.string.seek_and_destroy_02_reveal,
-            additionalRules = null,
+            missionAction = Ability(
+                title = "BLOOD RITES",
+                usage = R.string.seek_and_destroy_02_usage,
+                description = R.string.seek_and_destroy_02_description
+            ),
+            additionalRules = R.string.seek_and_destroy_02_additional,
             victoryPoints = R.string.seek_and_destroy_02_victory
         ),
         TacOp(
             id = "seek_and_destroy_03",
-            title = "DOMINATE",
+            title = "TARGETED FOR ELIMINATION",
             archetype = Archetypes.SEEK_AND_DESTROY,
             reveal = R.string.seek_and_destroy_03_reveal,
             additionalRules = R.string.seek_and_destroy_03_additional,
@@ -123,27 +123,37 @@ object TacOpRepository {
         ),
         TacOp(
             id = "infiltration_01",
-            title = "TRACK ENEMY",
+            title = "SABOTAGE",
             archetype = Archetypes.INFILTRATION,
             reveal = R.string.infiltration_01_reveal,
+            missionAction = Ability(
+                title = "BLOOD RITES",
+                usage = R.string.infiltration_01_usage,
+                description = R.string.infiltration_01_description
+            ),
             additionalRules = R.string.infiltration_01_additional,
             victoryPoints = R.string.infiltration_01_victory
         ),
         TacOp(
             id = "infiltration_02",
-            title = "STEAL INTELLIGENCE",
+            title = "PLACE DEVICES",
             archetype = Archetypes.INFILTRATION,
             reveal = R.string.infiltration_02_reveal,
+            missionAction = Ability(
+                title = "Place Device",
+                usage = R.string.infiltration_02_usage,
+                description = R.string.infiltration_02_description
+            ),
             additionalRules = R.string.infiltration_02_additional,
             victoryPoints = R.string.infiltration_02_victory,
         ),
         TacOp(
             id = "infiltration_03",
-            title = "PLANT DEVICES",
+            title = "INTERCEPT ENEMY PLANS",
             archetype = Archetypes.INFILTRATION,
             reveal = R.string.infiltration_03_reveal,
             missionAction = Ability(
-                title = "PLANT DEVICE",
+                title = "INTERCEPT ENEMY PLANS",
                 usage = R.string.infiltration_03_usage,
                 description = R.string.infiltration_03_description
             ),
